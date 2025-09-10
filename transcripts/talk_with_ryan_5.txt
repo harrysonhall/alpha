@@ -1,0 +1,2109 @@
+[00:00] Wait, can you talk for a minute?
+[00:02] Yeah.
+[00:03] Okay, perfect.
+[00:04] Sweet.
+[00:05] Okay.
+[00:06] So, here, share your screen for a moment.
+[00:14] I'll show you what an API is.
+[00:16] What am I going on?
+[00:19] Huh?
+[00:20] Like, what do you want me to share?
+[00:22] Go to StellarMLS.
+[00:23] Okay.
+[00:24] Oh, crap.
+[00:25] Can I take this call real quick?
+[00:28] Sorry.
+[00:29] You're good.
+[00:30] One second.
+[03:29] You're good.
+[03:59] You're good.
+[04:29] You're good.
+[04:59] You're good.
+[06:30] .
+[06:35] .
+[06:40] .
+[06:45] .
+[06:50] .
+[06:55] .
+[07:00] .
+[07:05] .
+[07:10] .
+[07:15] .
+[07:20] .
+[07:25] .
+[07:30] .
+[07:35] .
+[07:40] .
+[07:45] .
+[07:50] .
+[07:55] .
+[08:00] .
+[08:05] .
+[08:10] .
+[08:15] .
+[08:20] .
+[08:25] .
+[08:30] .
+[08:35] .
+[08:40] .
+[08:45] .
+[08:50] .
+[08:52] .
+[08:54] .
+[08:56] .
+[08:58] .
+[09:00] .
+[09:02] .
+[09:04] .
+[09:06] .
+[09:08] .
+[09:10] .
+[09:12] .
+[09:14] .
+[09:16] .
+[09:18] .
+[09:20] .
+[09:22] .
+[09:24] .
+[09:26] .
+[09:28] .
+[09:30] .
+[09:32] .
+[09:34] .
+[09:36] .
+[09:38] .
+[09:40] .
+[09:42] .
+[09:44] .
+[09:46] .
+[09:48] .
+[09:50] .
+[09:52] .
+[09:54] .
+[09:56] .
+[09:58] .
+[10:00] .
+[10:02] .
+[10:04] .
+[10:00] Okay, right click.
+[10:04] Yeah, right click.
+[10:06] Oh, shit.
+[10:08] Yeah.
+[10:10] What do you see?
+[10:11] It says back, refresh, save as, print, send tab, create, QR, read aloud, translate, open
+[10:18] sidebar, add page to collection, share screenshot, view page source, inspect.
+[10:24] Click on inspect.
+[10:26] Okay.
+[10:28] So look at this.
+[10:29] This is basically, so go to, go to, pull the, pull the tab out a little bit.
+[10:39] Oh, what do you mean?
+[10:42] Like you know how it's like split screen?
+[10:44] Yeah, like do that, but with the, with the middle, with the, the middle one.
+[10:52] Like oh, shit, I forgot I can do this, like right here.
+[10:57] Replace this thing and move it a little over here.
+[11:00] This line.
+[11:01] I can't see what you're saying.
+[11:02] Do you see, wait, do you see the cursor, by the way, that I'm like, like you can't see
+[11:08] me drawing on the screen?
+[11:10] No.
+[11:11] Oh, damn.
+[11:12] Oh, but it's like, it's like right next to the search bar.
+[11:15] You know, it's like the, like, like I'm saying, like resize the, the middle of the, the screen
+[11:21] there.
+[11:22] Here?
+[11:23] No, a little more to the left.
+[11:31] More, more, more, more, keep going, keep going, and one more, one, and then, and then, so
+[11:37] you see like there's this vertical line separating?
+[11:39] Yeah, like right there.
+[11:40] Yeah, exactly that.
+[11:41] Like grab it and drag it to the left a little bit.
+[11:44] Okay, so click on the, click on the, let's see, maybe click on the three dots at the
+[11:53] top right.
+[11:55] Oh, yeah, click on the dock location and click on the bottom one.
+[12:01] It shows like a bottom symbol, that, yep, that one.
+[12:05] Yeah.
+[12:06] Yeah.
+[12:07] Okay, perfect.
+[12:08] So click on network.
+[12:09] Okay.
+[12:10] Okay.
+[12:11] So reload the page.
+[12:12] Like, refresh?
+[12:13] Yeah.
+[12:14] So look at this, let's take, let's take, and then click on, there's like a stop, there's
+[12:32] like a red stop button on the, on the left in the middle there, to the left.
+[12:38] Here?
+[12:39] Yeah, just click that.
+[12:40] And so let's see, scroll down in the listing a little bit.
+[12:50] So copy some text, like, for example, copy like the beginning of the, of the description,
+[12:56] it says like updated kitchen, like, right there.
+[12:59] Perfect.
+[13:00] Like, maybe the first four words.
+[13:03] Okay.
+[13:04] There you go.
+[13:06] Press control.
+[13:07] Yeah, command C or whatever.
+[13:09] And then go and click anywhere in the, in the network panel, just like click.
+[13:15] So it's like focused and then press command F.
+[13:21] Control F?
+[13:22] Yeah.
+[13:23] Sorry.
+[13:24] Control F. And then paste the, the, the word in.
+[13:36] And also, there's like these, like, two little, you see in that blue thing, there's like these
+[13:43] two little, like, vertical things.
+[13:46] Here?
+[13:47] It's like, so it's like, you see where it says like 1000 MS, 2000 MS, 3000 MS, and around
+[13:54] the 4000 MS, there's like these two vertical, like, bar things.
+[13:58] So on the little grabbers, yeah, drag those all the way to the, it's like you drag one
+[14:02] to the very right and you drag one to the very left.
+[14:04] It's kind of like a scope thing.
+[14:06] There you go.
+[14:07] So drag that one all the way to the left.
+[14:10] And then drag the other one all the way to the right.
+[14:13] And then go back to the, go back to the search thing, the find thing and press enter.
+[14:23] Oh shit, nothing popped up.
+[14:26] All right, fuck it, whatever.
+[14:28] Press just press the X, press the X thing there.
+[14:32] Not there, but the, yeah.
+[14:35] So pull, so pull the, make the inspect, this inspect panel thing like bigger again, like
+[14:42] resize, grab that middle vertical, or sorry, the middle, the middle, yeah, yeah, yeah.
+[14:49] And drag it up.
+[14:50] So okay, the reason, see, I didn't, I guess I didn't have to do all that, but the way,
+[14:56] so any application, all websites.
+[15:00] Just for a quick, just for your own context and whatever, all websites behind the scenes,
+[15:05] what they do is the browser will make these requests to servers.
+[15:09] You can think of servers literally just like your computer, but imagine a dedicated version
+[15:13] that sits in a data center and its only job is to basically serve you requests, meaning
+[15:20] when you go to a website, all it does is it'll give you information of whatever you're requesting.
+[15:26] And so all this information can be like all these different things, like there's images.
+[15:31] If you look, you'll see like, if you actually click on like, like you can click on a .png,
+[15:37] for example, if you click on the, on its name, yeah, like click right there and then go to
+[15:45] a preview.
+[15:46] There's a preview tab.
+[15:49] And so you can see there's the little, there's a little compass image right there and somewhere
+[15:53] this is being rendered on the, oh, it looks like in the directions.
+[15:57] Like if you look in the, the Stellar MLS, there's like the directions thing, but anyway,
+[16:02] so all this stuff gets like rendered and some of the information, yeah, you can press the
+[16:08] X, maybe click on the Fetch XHR.
+[16:11] It's under, it's in the filters kind of near the top, the top right-ish, yeah, click that
+[16:17] Fetch HXR thing.
+[16:20] And so one of these probably is, I don't know which one it would be, but one of these is,
+[16:28] is like grabbing the, it grabs all of the information in the listing and then it renders
+[16:35] it onto the page.
+[16:37] This is what an API does, basically, it like grabs this information, here, I can share
+[16:45] my screen too.
+[16:48] Can you see?
+[16:55] I see my screen.
+[17:00] Oh yeah, stop sharing your screen, you should be able to see mine.
+[17:05] Like.
+[17:06] Okay, yeah, I see.
+[17:12] I'm trying to find like, I guess I can just go to YouTube.
+[17:23] Like if I go to YouTube, for example, and I make this search, if I pull up the tab and
+[17:31] I look into the, look into the, this is like, and the reason for the API is because it's
+[17:40] really important.
+[17:41] It's basically all the information.
+[17:42] So if I reload this page here, and I'll just take like, let's see this, this real estate
+[17:53] for, real estate for beginners.
+[17:59] Let's see if we can find it.
+[18:04] But the main idea is just like it.
+[18:09] Yeah, here we are.
+[18:10] So what do you access to MLS?
+[18:13] Yeah, yeah.
+[18:14] See, like, for example, like in this thing, it like you, you get this data, and then the
+[18:19] browser will like render this data.
+[18:21] Like you see, it says real estate for beginners right here.
+[18:24] And then it says real estate for beginners right here.
+[18:26] And it's like 11 minutes, 18 seconds, 11 minutes, 18 seconds.
+[18:29] But anyways, so what I need is all of this stuff.
+[18:32] That's the important thing, because this is what we'll use to create our own custom one
+[18:36] of these, these like user interfaces.
+[18:39] And then, and we can do stuff once we have this data.
+[18:43] But anyways, but actually,
+[18:45] So one thing to mention, I don't know if this helps.
+[18:48] So on my MLS, let me share my screen.
+[18:52] Yeah.
+[18:55] So if I just give you my login, does that help?
+[19:00] What?
+[19:06] I gotta plug my computer in. One sec.
+[19:08] No worries.
+[19:29] Okay.
+[19:59] Okay.
+[20:00] All right, so let me share my screen.
+[20:14] Is it sharing?
+[20:16] It's sharing the Slack window right now.
+[20:19] All right, so on my MLS, can I exit out of this?
+[20:28] Yeah, you can exit out.
+[20:31] So on here, when you log in, you'll also be able to go into all those other things, like
+[20:40] I'll show you.
+[20:46] So these are, so this is Transaction Desk.
+[20:50] Right, okay.
+[20:52] So you'll be able to go through there, it'll automatically log you in.
+[20:57] And then, yeah, I think that's the main one.
+[21:04] You can mess around with these other ones, but I don't think it'll, it's really anything.
+[21:09] Okay.
+[21:10] But, so should I just give you my login so you can go and do whatever that is?
+[21:15] Yeah, actually, well, while we're on call, I guess, do you mind if I, like, could I log
+[21:21] in and just kind of explore for a moment, just kind of see how it's set up?
+[21:25] I'll share my screen too, so you can see.
+[21:28] Yeah, one sec, let me pull my login.
+[21:32] Stop sharing.
+[21:34] Okay, go, like, share your screen so I can see where you're at.
+[21:43] Yeah, I'm sharing.
+[21:44] Should I go to, so go to still around?
+[21:49] Are you sharing your screen still?
+[21:50] No, I stopped.
+[21:52] Oh, wait.
+[21:54] Wait, hold on.
+[21:56] You see?
+[21:58] Yeah.
+[21:59] Okay, do Stellar MLS.
+[22:03] Okay, MLS login.
+[22:09] 261.
+[22:11] 261.
+[22:15] 569.
+[22:17] 569.
+[22:20] 253.
+[22:23] Login.
+[22:26] And then the password is capital C.
+[22:30] Capital C.
+[22:33] O-D-Y.
+[22:35] O-D-Y.
+[22:38] B-L-A-Z-E.
+[22:40] B-L-A-Z-E.
+[22:43] Hashtag three.
+[22:45] Hashtag three.
+[22:48] Login.
+[22:51] Yeah, and then it might send me a verification.
+[22:53] No?
+[22:54] Oh, fuck.
+[22:55] Do hashtag two.
+[22:57] Do what?
+[22:59] Just take away, oh, shit.
+[23:00] Same password, but hashtag two.
+[23:03] Hashtag two.
+[23:04] My bad.
+[23:06] There it is.
+[23:07] That should work.
+[23:10] Okay, and then send the verification.
+[23:15] One sec.
+[23:20] 331.
+[23:22] 047.
+[23:24] 047.
+[23:30] Okay, cool.
+[23:32] So, wait, where was the interface?
+[23:34] How did you get to the interface?
+[23:37] Click that red.
+[23:39] Yep, there.
+[23:43] Okay.
+[23:45] Read later.
+[23:47] So, this is what they call the matrix or whatever?
+[23:50] Yeah.
+[23:53] But you have to understand something.
+[23:55] Not every area uses Stellar.
+[23:59] Like, Miami uses a different MLS.
+[24:04] Right, right, okay.
+[24:06] So, it'll be different for different.
+[24:08] This is just like all of Tampa, really.
+[24:10] So, I can just type something in here?
+[24:13] Or how do I pull up a quick listing?
+[24:15] Search quick.
+[24:16] Yep.
+[24:19] And just do, like.
+[24:21] You can search the number, street number.
+[24:25] Or can I do, like.
+[24:28] You don't really want to use that.
+[24:31] Just go to street number right under.
+[24:34] This thing?
+[24:35] Yeah, and just type in a number.
+[24:37] And it'll pull an address up.
+[24:39] No, yeah, yeah, 87 matches.
+[24:41] Results at the bottom.
+[24:44] Left.
+[24:45] Oh, okay.
+[24:46] Yep.
+[24:48] And then just pick a property.
+[24:50] I just want to see something.
+[24:55] Yeah, so if you just want to mess around in there.
+[24:57] Okay.
+[25:00] time. Yeah, that's fine.
+[25:09] Okay. Do you still live in Virginia? Yeah, I still live in Virginia.
+[25:18] Yeah, see, so like behind the scenes, it makes this request to this endpoint
+[25:23] here, and then
+[25:28] Okay, interesting.
+[25:32] Yeah, I didn't, I don't know what any of this is. Yeah, yeah, it's just like API is just like all the data you can think of it as like all the back end stuff. Yeah, and it's just making requests to that to that information.
+[25:58] Okay, interesting. Okay, one, wait, one thing real quick. Can we, this is super important. Can we, can we export, um, so can we export the, the, I'm going to exit out of the MLS thing.
+[26:17] And I was only I was using it in an incognito tab. So it didn't save any of that information. But, um, you're good. I just remembered this, like, this is this, it took some notes. So, yeah, can we export your emails? Like, that's, yeah.
+[26:35] Okay, let me share my screen. And then we'll just walk through it real quick. Yeah, yeah. Like, if we can just start with that, because it takes some time, I think.
+[26:44] Well, you just want between the title company and I.
+[26:47] Yeah, well, I have, well, is there any, okay, so in your in, in, in your work email, is there any, like, is there anything in there that you wouldn't want me to see?
+[26:58] Um, I don't think so.
+[27:01] Because otherwise, I'm, is it possible you can just export the entire, your entire thing and just send it?
+[27:07] Sure.
+[27:07] Okay, that would be extremely helpful. Like, if we can get that, if we can get that, because that, that will give me, like, the information to be able to work with to, like, create, create it and cater it to exactly, like, what I'm like, what, what you, what you need, basically. And then if we can get that, and then we can eventually get the, um, the stellar.
+[27:30] So, yeah, I'm sharing screens.
+[27:32] Yeah. Okay. Okay. So, look up, uh, look, uh, look up how to export Google or how to export Gmail on Google.
+[27:42] Okay.
+[27:49] Wait, are you doing it in here?
+[27:51] No, I just searched it on my phone.
+[27:54] Or do it, do it, do it, uh, in, in the, in the browser. It'll take you to this one thing, to this, like,
+[28:02] like chat GPT?
+[28:04] Just, just type it in. You'll see.
+[28:07] Oh, can you see my screen still?
+[28:09] Yeah, yeah. I can still see.
+[28:11] So, um, it comes export.
+[28:14] Gmail and then hit.
+[28:16] Oh, Gmail.
+[28:18] Yeah. And then just.
+[28:22] Okay. So, click on export your data from Gmail.
+[28:27] Right there. Yeah. Perfect. And then.
+[28:32] So, scroll down some.
+[28:35] You'll click on, scroll down some more.
+[28:40] All right, go back up and click on the link.
+[28:42] There's a link that says, learn how to download your data.
+[28:47] And then scroll down.
+[28:53] Click on that Google takeout thing.
+[28:55] And then, okay. So, click on D select all.
+[29:01] And then, um, go down until you hit the mail.
+[29:21] Right there.
+[29:22] Right there. Perfect. Yeah. Check that. And then click on all mail data included.
+[29:37] Cool. So, you, so you don't care if we can do the entire thing.
+[29:42] No, I don't care.
+[29:45] That'll be helpful. And then, okay. Yeah. Click. Okay.
+[29:48] Oh, or that's fine. Yeah, you're fine. You're fine.
+[29:51] And then scroll all the way to the bottom.
+[29:55] And then click next step.
+[29:58] And, um.
+[30:00] File size, you can do, do for file size, do like,
+[30:09] you can leave those.
+[30:10] The file size one though, make that like four gigabytes.
+[30:17] And then, okay, yeah, that's fine.
+[30:21] And then click on create export.
+[30:23] And then in the background,
+[30:25] so it's gonna start an export, basically,
+[30:28] and like, you'll get an email about it when it's done.
+[30:31] And then you can download it.
+[30:33] And then.
+[30:34] What, do I have to do anything right now?
+[30:36] No, but you can check your Gmail really quick.
+[30:40] And see if, yeah, there you go.
+[30:42] So once this is done, you'll, yeah, you'll see.
+[30:46] Hopefully by the time, like a little bit later in the call,
+[30:49] it'll be done.
+[30:50] It usually doesn't take too long.
+[30:52] But anyways, okay, that's really helpful.
+[30:57] And actually too.
+[30:58] All right, so I'm gonna share my screen really quick.
+[31:04] Okay, let me, hold on.
+[31:10] All right.
+[31:11] So I was, I sent an email.
+[31:14] So I figured out, I think, how the, how the.
+[31:17] Wait, I see your book.
+[31:19] Can you still see?
+[31:21] Yeah.
+[31:22] So I figured out how to, I think I figured out.
+[31:25] I was asking, like, apparently there's this thing.
+[31:28] It's called MLS grid.
+[31:33] And it's like.
+[31:39] Shit.
+[31:45] I guess like this is for the API thing.
+[31:50] But anyways, like I was, I sent this request to like,
+[31:54] to the Stellar MLS support or whatever.
+[31:57] And I said, hello, I was wondering how,
+[32:00] hello, I was wondering how to go about obtaining.
+[32:03] Wait, shit, why is this so zoomed in?
+[32:06] I was wondering how to go about obtaining access
+[32:08] to the Stellar MLS API.
+[32:10] What would be required to, in order to do so specifically.
+[32:13] I'm wondering if you could help provide some insight
+[32:14] on what I should do.
+[32:15] From my perspective, I've read through
+[32:17] some of this MLS grid PDF document,
+[32:19] which was like some document that kind of like covered
+[32:21] a little bit of how to do it,
+[32:23] but was a bit confused as to who should create what
+[32:27] in terms of accounts and was wondering
+[32:28] if I could get some clarification on that.
+[32:32] For context, I'm an independent software engineer
+[32:34] looking to create a software product for a customer
+[32:35] who is a realtor.
+[32:36] I'm looking to create an internal product
+[32:38] that would only be used by the customer themselves
+[32:40] for internal analytics and or eventually,
+[32:43] possibly more realtors that work in the same brokerage
+[32:47] as the customer realtor, but this is currently tentative.
+[32:51] Apologies in advance, as this might be a silly question,
+[32:54] but what should I do?
+[32:55] The software I'm trying to create requires access
+[32:56] to the same information that the realtors see
+[32:58] when they're using StemLS, Stellar MLS.
+[33:00] I attached some photos of what I mean
+[33:03] and the examples that I need.
+[33:04] Ideally, I need as much information about the listings
+[33:07] as I can get and the ability to search listings.
+[33:09] And so like I attached these photos and whatever,
+[33:12] and then this guy replied this morning.
+[33:15] He said, good morning.
+[33:16] The process to gain, this is such a weird response.
+[33:18] It doesn't even make sense in my opinion,
+[33:20] but he said the process to gain access to our APIs
+[33:23] would be simplified into use,
+[33:25] which it sounds like you explained,
+[33:27] and then having a third-party data access agreement
+[33:30] with all this information.
+[33:31] We would also need to have you correct
+[33:35] the MLS grid licenses to reflect the agent
+[33:37] you are working with and the broker they are under.
+[33:40] After this process is completed,
+[33:41] you will be able to start pulling the MLS data,
+[33:44] if you would like, which if you would like,
+[33:47] you can use the demo account to get started,
+[33:49] which I tried that, but it didn't really work.
+[33:51] Could you please give me the name of the agent
+[33:53] you are working with?
+[33:54] And so I didn't give him any information yet
+[33:56] because I didn't want to like, I don't know.
+[33:58] I just, I figured I would ask you for, before I do that.
+[34:01] But do you think I should,
+[34:04] like, could we just try calling this guy right now?
+[34:07] It says this direct thing.
+[34:08] You care if we try doing this?
+[34:11] No, I don't care, but if, I don't exactly understand.
+[34:14] So if you're logged into my MLS,
+[34:17] can you get all this or no?
+[34:20] Yes, not really.
+[34:21] It's not the right way to go about,
+[34:24] or it's not like the convenient way to go about getting it.
+[34:26] Really what needs to happen is like,
+[34:28] we need to get this thing called an API key.
+[34:30] You can think of it basically like it's a password
+[34:33] that you kind of give me on your behalf
+[34:36] or your broker's behalf that I can use
+[34:39] to then pull the same MLS data, if that makes sense.
+[34:43] And I just send it with every request that I make.
+[34:46] And so they have this,
+[34:48] cause they have this weird thing
+[34:50] and I was playing around with it.
+[34:51] It's like this MLS grid thing.
+[34:56] Let's see.
+[34:58] I don't even know what that is.
+[35:00] Yeah, I know. I get what I think it's I think it's um, this is their thing for like managing uh
+[35:09] I guess like uh data feeds and whatever and so you can add like you can add in like um
+[35:18] you can add in like uh brokers or whatever like I can go to subscriptions here and I can add in
+[35:25] these different types of feeds an IDX subscription a VOW subscription this broker only feed or a
+[35:33] demo subscription so I was playing around with this like this demo one but it wasn't even
+[35:38] fucking working and then I was trying to understand the process of like um this broker back subscription
+[35:45] subscription thing um I don't know but uh I think we should probably honestly call this guy
+[35:55] do you care if we try it sure all right hold on
+[36:06] no I know it might seem kind of like maybe not important but this is super important because if
+[36:12] I get this and then once I have your the emails like we can actually create probably a first
+[36:17] working I think I'll have all the information I need to create like a first like working iteration
+[36:22] of the actual thing that we can actually test which would be really cool but um so yeah let's
+[36:29] see four zero seven nine six zero
+[36:36] um
+[36:45] if you know your member ID number please press one if not please press two
+[36:52] member ID number like mine I guess should I uh
+[36:58] should I input that
+[37:03] wait hold on one for the support center have a question regarding a recent compliance notice
+[37:09] or other questions regarding MLS rules and regulations press two for data integrity
+[37:15] all listing corrections must be submitted in writing to admin seller mls.com
+[37:20] for all other listing related questions press three for administration
+[37:24] for data feed support or questions related to IDX press four for data services for billing
+[37:30] related questions press thank you for calling seller MLS's data delivery department if you
+[37:36] need assistance with data feeds data license agreements API access IDX there we go please
+[37:43] stay on the line for all other support inquiries please press one to be connected with MLS support
+[37:54] so
+[38:11] MLS this call may be monitored or recorded for quality assurance purposes
+[38:16] if you have time please hang on the line after the call for a brief service
+[38:20] hey is this Chris Hilson yes it is oh cool I sent you an email this morning about um about
+[38:28] uh like going about Stellar uh MLS API access I was just wondering if you might be able to help
+[38:34] me a little bit better over the phone um but yeah so um what would I need to do I guess exactly
+[38:43] uh in order to do that great
+[38:56] so you would just need to set up
+[39:00] you would just need to set up
+[39:07] do you set up a data consumer account and MLS red okay and with I'm just curious too so
+[39:17] is this something that I do or is this something that like the realtor or the broker would do
+[39:21] and then I guess that's kind of what I was uh wondering as well yeah so you would be the one
+[39:28] setting up the data consumer account up I just do a step-by-step guide to get
+[39:37] well data consumer account set up you're gonna set that up and then you're going to
+[39:46] send that basically like send the broker the email to sign the MLS grid
+[39:53] wait sorry what was that last part about when you put
+[40:00] agency and broker's name in there. It'll send them a MLS grid agreement sign, and then we'll be able
+[40:08] to start the process of getting you on to this. Okay, so I create the MLS grid account and then,
+[40:19] and which I've already done actually, and then I go to, I guess,
+[40:24] uh, sorry, I know this might be really inconvenient, but I actually have my, um,
+[40:30] my Realtor friend, like, with me. Is it possible we could, like, run through this really quick?
+[40:37] So you said you got the MLS grid? Yeah, yes. So I set, I set one up myself.
+[40:43] Um, I guess I'll have to reset up the subscription thing.
+[40:47] Okay, and then I, so manage subscriptions, and then what I, so if, and just to, uh, verify if I
+[40:55] wanted to do, um, I'm not completely familiar with, I guess, all these subscription types,
+[41:00] but if I was trying to create, like, an internal tool where it's like, it gets all the information,
+[41:04] would I, would that be the broker only subscription? Nope, that would be the broker back office.
+[41:10] Nope, that would be the broker back office. Okay, yeah, broker only.
+[41:17] Um, yeah, so I'm, I'm under the managed subscriptions option here, and I see,
+[41:27] uh, one for adding IDX subscription, one for adding VOW subscription, one for adding broker
+[41:32] only, or in parentheses, it says PDAP subscription, and then I see demo subscription.
+[41:40] You said back office. Oh, maybe it's, I have to edit the back office one. Okay, um,
+[41:53] okay, let's see.
+[41:58] Sorry, one moment. I think I see what you mean. It's because I created a dummy one. Oh, yeah,
+[42:03] okay, okay. So I just deleted it, and I, okay, broker back office subscription. Okay, so I'm
+[42:08] clicking that, and then product name, I guess. Does, is this, do I have to know the product
+[42:18] name right up front, or can I just put something kind of temporary here?
+[42:24] Most of the time in, like, back office, you're going to,
+[42:29] basically, it's just going to be a back office tool. Okay, okay, I'll just name it that.
+[42:39] Okay, and then, so do I check for the contractor option that says, do you intend to use a third
+[42:46] party contractor to facilitate your access to MLS data? Would I check this, or no?
+[42:55] I can't believe I'm not going to be shut up.
+[42:59] No.
+[43:00] Yeah, I guess I just wasn't sure from my own perspective if I should check it or not.
+[43:16] You would be the third part. Yeah, exactly. That's why I was wondering, like,
+[43:22] if I was just curious if he creates it, and then maybe checks that and adds me in or something. I
+[43:27] don't know. Or I could, I mean, I guess I could also, like, add myself to the, to the, to the
+[43:41] Or I could, I mean, I guess I could also,
+[43:46] like, add myself.
+[43:55] When you set this up, you would be the data consumer?
+[44:00] Yes, I believe so.
+[44:03] Yeah, and then when you send them the data,
+[44:06] yeah, and then when you send them the data,
+[44:11] then you're going to,
+[44:15] they will get, they will sign it.
+[44:18] Okay, so,
+[44:22] so then do I, I do check this, I guess?
+[44:26] Yeah, I don't think it really matters. Okay, okay. All right, I guess.
+[44:42] I guess I can leave it unchecked. Like, what do you think is easier?
+[44:46] Or if it doesn't matter, just probably leaving it unchecked?
+[44:48] It's always easier. I think that's, it's always easier to just leave it unchecked.
+[44:54] Always easier. I think that's the bridge.
+[44:58] Okay, okay.
+[45:00] I see. Okay, so I left it unchecked. I press next and I can see all these options. I'll just do when
+[45:07] theirs would be Stellar MLS. So I check that and then click next and then this license agreement thing.
+[45:20] Data consumer name. Is this my personal name or the name of the product or?
+[45:26] That would be your name, your information. Okay.
+[45:34] And then contact information, would this be me as well?
+[45:40] Yep, that's correct, it would be.
+[45:43] Okay, perfect.
+[45:55] Okay, so then I put in the broker's first name.
+[46:17] Okay, this would be the agent.
+[46:19] So, there'll be a little slide box below after you enter the broker's name.
+[46:26] Oh, that says include agent. Okay.
+[46:35] Ryan, I muted it for a moment. Who's the broker?
+[46:38] Ray, but is he going to have to approve this?
+[46:42] Is he going to have to approve this?
+[46:46] Possibly, would that be okay? Should I recall?
+[46:51] Should we do this later? Are you cool with him like that, you think?
+[46:54] Yeah, I don't know how to explain this to him to where he'd sign off on it.
+[47:00] Right.
+[47:01] But ask him, can the agent sign or the broker has to sign?
+[47:07] Okay, let me, I'm just curious, is it possible for the agent to sign or does
+[47:13] the broker like have to sign or approve or whatever?
+[47:21] Right.
+[47:26] Okay, okay. All right. Hold on just a moment.
+[47:32] I muted it again. What do you think?
+[47:38] I just don't know how to explain this to him to sign.
+[47:40] Yeah, no worries. I mean, we could call him back later too, but I don't want to pressure you right
+[47:48] now. But basically what we're doing is like, I can ask if it incurs extra charges or anything
+[47:57] like that, I guess.
+[48:00] Yeah, check that too.
+[48:02] With that, so I'm just curious as well, does this, does doing this, like getting this API
+[48:07] access, does this like incur any extra charges or like anything like that, that you know of?
+[48:14] So with us being a broker back office, there will be a fee of $450 per calendar year.
+[48:21] It's not just because you're getting more data and things like that.
+[48:25] Right. Okay. Okay. Okay. Okay. So $450 per calendar year, is that charged? Is that something
+[48:35] that's like charged up front or do you know?
+[48:38] It will be charged up front. It would be prorated for the first year and then
+[48:44] in December, another new joint will come out again.
+[48:48] Okay. I see. Okay. All right. All right. Sorry. Hold on just a moment. I'm just talking,
+[48:55] I'm just asking my realtor friend what he thinks of this.
+[49:01] So yeah, what do you think? Should we call back later perhaps?
+[49:06] Yeah, probably.
+[49:07] Okay.
+[49:08] Figure this all out first.
+[49:09] Okay. All right. Yeah, yeah, yeah. At least we know that's good.
+[49:13] Oh, yeah.
+[49:15] Okay. I guess he's going to have, he's going to talk to his broker really quick beforehand,
+[49:23] but yeah, so I guess we're going to, I'm going to pause it for right here for the time being,
+[49:29] because I guess I didn't realize that this was how this all works and whatnot,
+[49:33] but this was extremely helpful and I really appreciate your help.
+[49:37] So, but yeah, like as soon as I get this, as soon as we get this figured out,
+[49:42] we'll continue with setting it up and whatnot. But yeah, thank you again.
+[49:47] Thank you for watching.
+[49:48] All right. Have a good one.
+[49:50] Bye.
+[49:53] Okay, sweet. Okay, sweet. That's really good information that we at least know.
+[49:57] We know how to use it. So for you to do...
+[50:00] Is this you 100% need it or?
+[50:03] I mean, ideally, realistically, yes,
+[50:07] it would be very preferable if we,
+[50:10] because this will give us all the same,
+[50:12] like here's the thing,
+[50:13] everything that you're doing,
+[50:15] like all this stuff and you're in like,
+[50:18] like if we want the tool to do all the same stuff,
+[50:21] then ideally we need the same data.
+[50:26] What exactly is the tool doing for this?
+[50:31] Well, like for, I mean,
+[50:34] I don't know if you scroll down in this example,
+[50:36] but like at the bottom here,
+[50:38] you were showing me like,
+[50:39] there's like stuff like the escrow agent
+[50:41] and like stuff like that,
+[50:42] like information like that would be pretty important.
+[50:47] And honestly, like just being able to get the information
+[50:49] like this would be pretty important.
+[50:51] Cause here's the thing,
+[50:52] like we could try and scrape data from Zillow,
+[50:57] but that's not as reliable as having it
+[50:59] from a dedicated API.
+[51:00] Cause the scraping is like,
+[51:02] the scraping is more like.
+[51:03] There's no way you could do it with just my login.
+[51:06] You'd need the back office.
+[51:10] Well, I mean, it's possible I could do it with your login.
+[51:16] Cause I just don't know what he's going to say about this.
+[51:23] Cause he doesn't really like understand.
+[51:26] Right.
+[51:27] What we're trying to do yet.
+[51:32] Or if we could just work on all the other steps first
+[51:36] and then bring it to him what we have
+[51:38] and then maybe he'll sign off.
+[51:40] I just don't know if he'd sign off right now.
+[51:42] Hold on.
+[51:43] Are you certain that two people cannot be signed in
+[51:45] at to Stellar MLS at the same time?
+[51:49] I'm almost positive, yeah.
+[51:51] Why?
+[51:51] Why would you say that?
+[51:52] Just curious.
+[51:53] Because when I go here, I'll share my screen.
+[51:56] Okay.
+[51:58] Wait, can you see my screen?
+[52:01] Yes, yes, I can see.
+[52:03] You can see Stellar?
+[52:04] Yep.
+[52:05] So like, let's say I go to search right now.
+[52:07] Right.
+[52:11] You're still logged in, right?
+[52:13] No, but here.
+[52:15] Oh yeah, you need to log in.
+[52:18] Stellar MLS.
+[52:21] Okay.
+[52:27] What's the, what is it again?
+[52:30] 261.
+[52:31] 261.
+[52:33] 569.
+[52:34] 569.
+[52:36] 253.
+[52:38] 253.
+[52:42] The password?
+[52:44] Capital C.
+[52:45] Capital C.
+[52:47] ODY.
+[52:49] ODY.
+[52:50] B-L-A-Z-E.
+[52:52] B-L-A-Z-E.
+[52:53] Hashtag two.
+[53:09] Ryan, should I click, should I save this or no?
+[53:13] If you want.
+[53:15] All right, I guess for right now I will.
+[53:17] But I can delete it.
+[53:21] It sent the password.
+[53:24] Oh.
+[53:26] 662.
+[53:28] 662.
+[53:31] 855.
+[53:33] 855.
+[53:39] Okay.
+[53:40] Hold on a minute.
+[53:41] I'm in, I'm just pulling my screen up next to yours
+[53:44] so I can.
+[53:45] Okay, so I'm in here and I can see both of you.
+[53:50] Okay, you can see my screen?
+[53:51] Yep.
+[53:53] All right, so.
+[53:57] When I try to do this.
+[54:07] Okay, it's working right now.
+[54:09] Should I try to do, should I try to do one too?
+[54:12] Okay, I'm going to do, click that thing.
+[54:15] Read later, read later.
+[54:18] Search residential quick.
+[54:21] Typing in like street name five.
+[54:24] 74 matches come up, results.
+[54:28] You're still in it?
+[54:28] I'm still in it.
+[54:30] So far, okay, it's pulling, I've pulled up some listings.
+[54:36] I'm still in it.
+[54:36] So far, okay, it's pulling, I've pulled up some listings.
+[54:40] Going through some more listings.
+[54:42] Oh, crushing up.
+[54:47] You're still on it?
+[54:48] I'm still on it.
+[54:50] All right, maybe it does work.
+[54:52] But I've had like a time, like times where I had two
+[54:57] and I was like, okay, I'm done.
+[54:59] I'm done.
+[54:59] I'm done.
+[55:00] I'm done.
+[55:01] I'm done.
+[55:02] I'm done.
+[55:03] I'm done.
+[55:04] I'm done.
+[55:04] I'm done.
+[55:05] I'm done.
+[55:06] I'm done.
+[55:07] I'm done.
+[55:08] I'm done.
+[55:00] two browsers open with the same, and then it says,
+[55:03] sorry, this URL is expired.
+[55:08] But if it works.
+[55:09] Did you leave that sitting for a while?
+[55:10] Do you remember?
+[55:15] Probably.
+[55:16] Like if you left the tab open,
+[55:17] it could have been something like that.
+[55:19] Yeah, maybe that, I don't know.
+[55:21] Well, what we can do for now is,
+[55:24] I guess since this works,
+[55:25] if you're cool with me just using this.
+[55:28] Yeah, I don't, yeah, that's fine.
+[55:31] What we can do for now is,
+[55:33] yeah, cause this stuff,
+[55:34] like the seller's preferred closing agent
+[55:35] and realtor information,
+[55:37] and the way it's all presented is just like,
+[55:39] this is very, it's very,
+[55:41] this would be very helpful.
+[55:44] Just having this straight up information.
+[55:46] But, and what we can do is I can work off of this.
+[55:50] We could create like,
+[55:53] we could create a working demo,
+[55:55] and then we can go and get like,
+[55:58] we could try and present that to the,
+[56:01] to that Ray guy if that's cool later on.
+[56:03] Yeah.
+[56:04] Cause then.
+[56:05] Yeah, I think that's a better plan.
+[56:06] Yeah.
+[56:07] Because then we have something in front of him,
+[56:08] and then, like he doesn't even know
+[56:10] that I'm trying to do anything at all.
+[56:11] So this would just be a random thing to him.
+[56:15] Right, right.
+[56:17] If anything, okay, then that works out quite well.
+[56:19] Perhaps it could be a pitch.
+[56:20] Yeah.
+[56:21] Like if we make it, you know what I mean?
+[56:22] Exactly.
+[56:23] And then it could be something that either he invests into,
+[56:26] or he uses for all of his agents.
+[56:30] That would be fucking perfect, man.
+[56:32] So we, I think that's a better way to go.
+[56:35] Also too, right there, it says Google takeout,
+[56:37] your data is ready to download.
+[56:40] Oh.
+[56:41] So yeah.
+[56:41] Okay, now what?
+[56:42] Manage takeout request.
+[56:47] And then click on, okay, so,
+[56:51] click on download for part one and part two.
+[57:03] What?
+[57:07] Do you use this passkey thing?
+[57:12] Yeah, hold up.
+[57:16] Dude, this is so, this is extremely beneficial.
+[57:21] And also, I'm just curious,
+[57:23] does it normally make you ask for,
+[57:26] like, do you have to enter your email,
+[57:28] or does it often, when you're signing into Stellar MLS,
+[57:32] does it often, okay, cool, that download started.
+[57:43] What's the progress on it?
+[57:44] Wait.
+[57:47] This?
+[57:48] Yeah.
+[57:49] Do you see at the top right, it's downloading?
+[57:52] Yeah, I don't know what that is.
+[57:53] Click it.
+[57:56] Oh, wait, I don't see it.
+[57:57] If there's a window on your screen, I don't see it.
+[58:00] I only see this.
+[58:01] It's not possible.
+[58:03] Like, click on the,
+[58:03] you see on the top right of your browser window,
+[58:05] there's this down, there's like a down arrow?
+[58:09] Oh, yeah?
+[58:10] Yeah, click that.
+[58:11] Oh, it says all mail, including spam and trash,
+[58:14] is downloading.
+[58:15] Does it give you a time?
+[58:16] On that, it's like 10 minutes.
+[58:19] Cool.
+[58:20] Start the part two as well.
+[58:24] I thought I did that.
+[58:26] Oh, did it?
+[58:27] Are they both downloading?
+[58:28] When you click on that down arrow, do you see both of them?
+[58:32] Yeah, now, oh, crap, I'm downloading part two twice.
+[58:36] You can cancel one of them.
+[58:39] It says, oh, no, no, nevermind.
+[58:42] I think this is full.
+[58:45] Okay, let's go on.
+[58:50] Okay, that is fucking perfect.
+[58:53] But I was just curious.
+[58:54] So, with Stellar MLS, does it normally make you
+[58:58] like re-log in every now and then or something?
+[59:01] Yeah, sometimes.
+[59:02] So, you just have to text me for the code.
+[59:04] Okay, all right.
+[59:15] Yeah, this will be.
+[59:16] So, what else?
+[59:17] Let's see.
+[59:19] Okay, so, with Transaction Desk,
+[59:25] this is, Transaction Desk is what again, exactly?
+[59:29] It's basically like where you keep all your.
+[59:31] I don't know.
+[59:32] Yeah, it keeps all the documents and forms,
+[59:34] and this is where I write a contract.
+[59:36] This is where I send the contracts while I go to signing,
+[59:38] and then I go to doc to sign.
+[59:39] So, I don't know, yeah, it keeps all the documents
+[59:42] and forms, and this is where I write a contract.
+[59:45] It's all integrated, but this is,
+[59:50] I don't know that every agent uses this
+[59:52] because this is just what like my admin office
+[59:56] has access to every single one
+[59:57] of the agent's Transaction Desk.
+[60:00] and
+[60:03] This is where she approves the documents she checks them to make sure the files up-to-date
+[60:09] See where it says approved like she does all that
+[60:13] Okay, can you still see my screen yeah dang I can I can go into the transaction desk too I can see what you mean
+[60:20] Yeah, so she just like approves them and then once they're approved
+[60:25] Sometimes she takes them out of here
+[60:28] Um, so this is for the most part I have humans basically sit
+[60:35] Yeah, all the documents are in here and this is where I have to upload once I get stuff signed
+[60:41] Because when you up and I get stuff signed it go like someone else takes care of it or pulls it my admin
+[60:48] Yeah, my admin takes care of it. I see. Okay, okay
+[60:52] So
+[60:55] Realistically, I'm just curious
+[60:56] this is essentially the same concept of like like really like they could use for example if they really wanted to although it wouldn't be
+[61:02] like convenient like you could use Google Drive and
+[61:06] If you shared the Google Drive with whatever that your admin that girl or whatever
+[61:11] Like she would pull it. She'll pull it down and do the same thing. So it's just the idea is it's just this a storage place
+[61:16] basically
+[61:18] Yeah, essentially and this is it just had like here's a example
+[61:23] So let's say I go to this thing
+[61:26] And I go to forms
+[61:29] We have a tab on here
+[61:34] Okay, see where it says office proprietary, yeah
+[61:38] So she created this and this is all our office proprietary docs
+[61:43] All of our office proprietary
+[61:45] Like things things that we need some things like a commission form. This is where that commission. Oh, that's perfect. Yeah
+[61:54] And then forms is just like every single possible thing
+[62:03] These are all Florida
+[62:06] like
+[62:07] approved contracts all of these
+[62:10] Okay, I see so these are the only contracts were allowed to use
+[62:19] Forms
+[62:21] exclusive buyer
+[62:23] brokerage agreement and
+[62:25] Then anything with an M a red M. I have is mandatory
+[62:30] Okay, I see
+[62:32] You
+[62:38] By the way, this Ray guy is he the guy who owns your brokerage Miranda and Associates
+[62:43] Mahara yeah for Hara and Associates. He's like the founder or CEO or essentially
+[62:49] Yeah
+[62:50] Interesting, okay
+[62:52] You
+[62:57] Okay, yeah, I kind of see what you mean
+[62:59] I'm telling you anything you we can bring to the table to make his broken brokerage more innovative more modern
+[63:08] Like up-to-date like let me give you an example. There's this guy's serve hand, right?
+[63:14] Can you see my screen? Yeah, I
+[63:17] Have a friend who works for him, but he's like the difference between my brokerage and his brokerage is
+[63:24] This is a global bro. Just actually so you're not really working with the broker. You don't even talk to the broker
+[63:30] He's also like a famous real realtor
+[63:33] so it's not really a hand-on-hand, but
+[63:36] this guy
+[63:39] No, no, no, this is my friend's brokerage. Oh, yeah, right this guy on YouTube
+[63:46] So what he's created his entire like
+[63:51] Technology and everything in this he has some like like this simple
+[63:57] He has some crazy stuff studios ID lab. Like most brokerages don't have any of this and
+[64:05] It's all like because he has I guess a guy who knows how to create all this
+[64:12] Um
+[64:13] This is what like some of this stuff is what my brokerage is missing
+[64:18] Like we're just a normal, you know brick-and-mortar brokerage essentially, right?
+[64:23] But like the more advanced the more AI can be implemented the more innovative we can make the brokerage
+[64:29] I'm telling you anything that you can create to simplify
+[64:33] The process of buying and selling real estate as a as a real estate broker
+[64:38] For a company to bring on new agents training
+[64:41] Anything that makes that easier the business process itself exactly like killing that will invest into like who will the broker?
+[64:49] We only got a hundred thirty agents, but if I'm like, yeah, we're like Ray
+[64:53] I mean, he would probably invest into it if it you know makes things easier for his staff his company
+[65:00] new agents, anything that can help him be more advanced.
+[65:04] Hell yeah.
+[65:05] How many transaction coordinators do you guys got?
+[65:11] So I don't like, we don't have transaction coordinators for like,
+[65:15] you have to hire individually.
+[65:16] Right.
+[65:18] Like our brokerage doesn't have a go-to one.
+[65:22] We just, it's kind of freelance.
+[65:23] Mm-hmm.
+[65:26] So let's say we did have this product that he could give,
+[65:30] pay for and give to all of his agents.
+[65:33] I mean, that'd be big.
+[65:35] That would be.
+[65:37] Yeah, 100%.
+[65:40] Also for, I think we're hitting on the big things here.
+[65:45] So we've got the emails.
+[65:46] Those are really fucking important.
+[65:48] We've got the Stellar MLS, which is extremely important.
+[65:52] I mean, I'm just throwing more ideas,
+[65:54] but like just other things that take a lot of time.
+[66:00] Like, here's another thing, like think about real estate marketing.
+[66:04] Think about how a realtor markets their business.
+[66:08] So it's.
+[66:08] Facebook ads.
+[66:09] Either Facebook ads, Instagram ads, any social media ads, right?
+[66:15] That's one.
+[66:16] Number two, we pay tons and tons of money to platforms like Zillow,
+[66:21] realtor.com to buy their leads, right?
+[66:25] That's another thing.
+[66:26] I don't know if that's really relevant, but I'm just saying.
+[66:29] Wait, wait, hold on.
+[66:35] That could be very relevant.
+[66:39] So, but what I was going to was.
+[66:43] Wait, where was I going to?
+[66:45] You're saying you're saying like you pay a bunch of money to Zillow and stuff to buy their leads.
+[66:52] Yeah, but so different ways we generate leads.
+[66:55] Another one that takes a lot of time is.
+[66:58] OK, let's say I just sold a house, right?
+[67:00] A house in a community.
+[67:03] I just sold it.
+[67:04] I sold it in four days, whatever the case may be.
+[67:07] And now I want to go market to that entire community, right?
+[67:12] So the process that I have to go about doing this is.
+[67:17] I have to go to my title company website, which I'll give you log into that, too.
+[67:21] If you want to use any of their softwares.
+[67:23] Yes, that would be helpful.
+[67:25] OK, I'll give you the log into that.
+[67:27] So.
+[67:30] One second, let me just text it to you so I don't remember.
+[67:33] No worries.
+[67:34] Don't forget. Sorry.
+[67:35] Can you also text the the seller MLS?
+[67:38] Just so I don't.
+[67:39] Just so I don't.
+[67:40] Yeah.
+[67:43] So what I have to do is can you see my screen?
+[67:45] Yes.
+[67:47] What I have to do, which also you can do this on Stellar, I just realized this.
+[67:52] So on Stellar.
+[67:54] You see my screen?
+[67:57] Right here, tax realist, right?
+[68:00] You can pull public records for all properties, see the owners like.
+[68:07] A bunch of things.
+[68:09] Good afternoon, Ryan.
+[68:10] Wait, so what is this?
+[68:11] What does this do?
+[68:14] Tax, it's all tax data like public records about properties, all property records, everything.
+[68:20] So let's say I go to realist here.
+[68:22] I'll send you this step by step to do this so you can see this thing.
+[68:26] So this is what I have to do.
+[68:29] To do mailers like I want to.
+[68:33] Then the list I have to select all the homes I have to pull the data.
+[68:38] Let me send you all this.
+[68:49] And if I could have something or someone do this for me, bro, I would pay money for it.
+[68:53] Like, it's just this takes me like I'm still procrastinating the one that I that I currently.
+[69:00] I'm trying to do because it just takes up so much time.
+[69:04] But this is how you pull the data.
+[69:08] From realist, right?
+[69:10] All right, send that.
+[69:11] Let's see.
+[69:12] Let's take a look.
+[69:12] Once I pull it, I print out a sheet of all the addresses to stick on the envelopes.
+[69:19] And then I have to print all the like, like, let's say I wrote that could be automated.
+[69:23] I got their services that literally will mail stuff, whatever you want.
+[69:28] Yeah, but it has to be friendly as you like.
+[69:32] Like my title company can do that, but they cost like crazy, like double the amount of
+[69:39] what it would cost me.
+[69:39] And it's like stamps alone or 75 cents each.
+[69:43] So.
+[69:45] Okay, so this thing, what is this thing you sent me?
+[69:48] So I'm in the drive.
+[69:51] Oh, shit.
+[69:51] Am I in my.
+[69:52] So it's mailer like mailer.
+[69:55] Everything's.
+[69:56] She.
+[70:00] Like, this is how we create mailers. It's how we pull the data.
+[70:03] Like, let's say I, like, her example is, is I'm pulling like unity.
+[70:08] So, I search the county, I, my searches, you know, single family homes.
+[70:13] And then I search, you know, I pick an area. So, let's say it's heritage harbor where Ronan lives. Right? Okay.
+[70:20] Then it, so it pulls all the data from all the homes there.
+[70:24] And then I have to print out all the pages, like, of all the addresses and the names so that I could stick it on my envelope.
+[70:33] And then I have to print out my letters, hold my letters, put it in.
+[70:38] Probably a few hours.
+[70:41] And then I have to take that stack of envelopes to the post office.
+[70:46] And then they have to put stamps on them, and I'm usually doing 200, 300.
+[70:54] Envelopes at a time. How much does it cost?
+[70:57] Like, 270 bucks.
+[71:02] For like, 200 something and you, you basically hold on. Wait, I need you to.
+[71:15] And also, like, I have, like, when we're pulling the phone numbers of those expired listings.
+[71:24] I'd love to be able to send emails out, like, instantly text message and email, so they get both in case 1 doesn't work.
+[71:33] Like, that's another thing, like, real estate marketing is a very tough thing in any way that I could do to get more leads. Like, that's another thing that we add to the software.
+[71:42] Like, there's so many that these agents will pay for to make their life simpler so that they can focus on doing more business.
+[71:49] Right, right.
+[71:52] So, like, the more research we do about Sir Hansi, what he implements, another thing that we can do is I know a company that does real estate photography.
+[72:04] He does all the pictures and then what he does is he has AI create a video, a property tour video out of the pictures and it looks legit.
+[72:13] Like, as if someone is like, they're filming it with the camera.
+[72:17] Yes, it literally looks completely real.
+[72:20] Show me an example.
+[72:21] Not only that, let me see.
+[72:29] Let me look up his thing.
+[72:34] Not only that, but, like, if we could connect something.
+[72:41] So, another, dude, there's just so many things that, like, I know.
+[72:46] So, like, here's another thing you see my screen.
+[72:50] Yes, another thing we have to do is before going to a listing appointment.
+[73:00] I pull oh, this is the wrong thing.
+[73:03] Sorry property.
+[73:05] We have to go on whatever the county's property appraiser what that is.
+[73:09] So, let's say, for example, Hillsboro.
+[73:12] Okay, we have to do this before, like, before we go meet with the list listing agent.
+[73:19] I mean, sorry, a seller for a listing agent meets with a seller.
+[73:24] We have to pull this.
+[73:26] We have to search the address.
+[73:27] So, let's say it's.
+[73:33] So, if this could be simplified all in one place, that would make it easier to.
+[73:36] So, let's say one nine, two, six, six.
+[73:42] It could be, and that's the goal.
+[73:46] So, this is all public information, so we have to go to this house.
+[73:51] We have to search it and then.
+[73:54] We pull all the data, this tells you everything about the property, it shows you the survey.
+[74:01] Which we need this survey.
+[74:03] You do, it shows you the sale history, it shows you what the property, the construction details about the property.
+[74:10] We have to pull all this when we're implementing our listing because we need to know the architectural style.
+[74:15] We need to know the flooring, we need to know the roof covering the codes, everything like we need all this.
+[74:23] And then we print this out and we send it to or we bring it to our listing appointment, so this pulls everything about a property up.
+[74:32] Not only that, this is also in MLS, so under that tax thing.
+[74:38] You can do realist and you can search a property and pull up information to just the most accurate is coming from the direct website.
+[74:48] Yeah, what I'm saying, we can say, can you repeat yourself? I zoned out there for a moment.
+[74:56] So, you can also pull this up on.
+[75:00] on realist. Oh okay. So you can search which an address but it's more accurate
+[75:05] from the website but from like whatever the property appraiser's website is for
+[75:13] that County. So for example this is Hillsborough.
+[75:19] How is it more accurate on there? Well maybe it's the same but I just feel like
+[75:26] it's easier to look at the information. So let's see this property suggestion
+[75:31] proceed and now I can pull all the data about this property and one thing to
+[75:41] show you. Are you still watching? I'm still watching. When I am like let's say
+[75:48] I'm creating a new listing. Let's go here.
+[75:57] Not that I'm on here.
+[76:01] Where is that? Whoa. I'm something.
+[76:07] Oh so add edit. So let's say I was going to add a new listing. I pull all the
+[76:30] data from this realist but it's automatic like when I go to here and I
+[76:34] type in the property address see where it says fill from. Right. So I fill it
+[76:39] all from that tax record. So if you go play around in tax and see if there's
+[76:43] anything you can add to make things easier. I mean that helps too.
+[76:48] Just more information in one place. What? I was just curious what that one
+[76:58] address was. 9-2. That's my old ad.
+[77:07] Okay this is yeah realist thing is perfect bro. What is? The realist thing is
+[77:16] definitely fucking helpful as shit. Yeah. Cuz look this is what I mean. Do you see
+[77:25] my screen? Yeah. So when I typed in this search here 9-2-6-6 Brianna Drive
+[77:34] what's or whatever. It makes a request to this which is really fucking good. Look
+[77:40] API realist so they have an API which is exactly what we need. And then the
+[77:45] response that comes back. So like notice notice this this tax ID the owner's name.
+[77:50] This is exactly like you can see it right here. Here's the address. Here's the
+[77:54] owner's name. Here's the the tag the APN. But this is perfect because we can
+[77:59] literally take all this information and render it in a way less shitty like UI
+[78:03] and like do a lot more. And then also combine it and integrate it with
+[78:07] other shit. Like maybe at the same time. Exactly. Cuz I see it. Like literally
+[78:12] we're building an all-in-one platform for everything. Like yes exactly. And like
+[78:18] it's a no-brainer. If I'm a real estate agent you said okay you can you can do
+[78:23] all this all in different platforms or you could pay a little bit of money. And
+[78:28] do it all in one. One deal and do it all in one. Exactly. That's the idea here. Yeah.
+[78:36] That's exactly the idea.
+[78:41] Okay. Okay. Let's see. Let's see. Oh I'm curious. Do you use Google Calendar for
+[78:47] like scheduling meetings? Do you schedule meetings and stuff? Yeah. And you use
+[78:52] Google Calendar? I would like to have that as a thing on there. Yeah I figured. So it's an auto.
+[78:57] Wait so so then I need to know exactly like what what tools do you use for
+[79:02] scheduling your meetings and stuff? I just implement it myself on Google
+[79:07] Calendar. Okay. And would you say do you know if other realtors use the same
+[79:13] thing? Yeah I would say they all use Google Calendar for the most part. Can I
+[79:20] see an example of what your Google Calendar looks like? Yeah I just honestly
+[79:25] I don't use it as much as I'd like to. But like I write a lot of things down
+[79:30] too. Right. Like I'm like something. Yeah I just have like a notebook. Okay. Well
+[79:37] like Google Calendar like I don't schedule anything for this week. Like I
+[79:43] guess I'm just curious do you have a template you follow or something? Like
+[79:46] no I don't have it. I literally just input. I don't even know how to like
+[79:50] another thing if I knew how to use this better or make it easier like I would
+[79:55] use it. But all I do is create a vendor task and then you
+[80:00] pay more for the appointment now or something. You pay more for the
+[80:04] appointment? Like see right, are you seeing my screen or no? I can see you're
+[80:09] on matrix, you're on Stellar MMOs matrix. How do I share a different tab? You'd
+[80:15] have to, it's like in the, in the thing you got to reshare. Oh damn, there's a
+[80:22] video about Stellar MMOs, that's cool. Okay, you see now? Yeah. So it says
+[80:32] appointment, like when I go to create an event or task and then there's like
+[80:36] appointment schedule, but it says premium. So you pay that, I don't know what it is.
+[80:45] But I guess that could be helpful if we could add this into there. Yeah, we could
+[80:50] do that. Yeah. Okay, what else? Okay, this is a side thing, but do you know, do you
+[81:03] know, you wanted a personal website, do you have an idea of like what name
+[81:08] you would want? Probably just Ryan Zampino, Tampa Realtor, something like
+[81:14] that. Okay. I'll probably ask Chad for some names, but what I wanted to do with
+[81:23] that, so this is kind of hard to explain. Or hold on, before we go, like kind of,
+[81:32] yeah, we'll talk about that another time. Yeah, yeah. All right, so Ronan made this
+[81:37] thing. Can you see my screen? Let me go on there, hold on. Okay, yeah.
+[81:43] Ronan made this thing. I'm going to pull up, actually, I'll just pull up this one.
+[81:49] So he was dissecting the, he was dissecting the third conversation we had, which is the
+[81:56] conversation where you showed us basically, just to make sure, this was the conversation where.
+[82:04] It's not even anything crazy.
+[82:12] So you were showing us, yeah, you were showing us.
+[82:16] Yeah, that's, that's also a way that you can pull the mailers from on that website.
+[82:22] So like I was saying, that title company charges more.
+[82:25] Right. That same thing, you can export that list, that farm list, and create a mailer,
+[82:34] and then it automatically does it. Create a mailer, like it will automatically mail stuff out?
+[82:41] Yeah, I'll pay for it, I'll select the list, it'll pull all the addresses, and then it'll mail it
+[82:47] for me, but it just costs a lot more. Right, right, that's convenient.
+[82:55] So, and is this, would you say, okay, so can you validate this process? So basically,
+[83:02] investor wants to find a lead to invest in. Huh, I guess this is only specific to the investor,
+[83:09] not, like, was this process solely for the investor or for you as well?
+[83:13] No, I use that as a real estate agent.
+[83:15] Right, so this, okay. So anyways, pull a list of pre, well, so, all right, I guess,
+[83:22] fuck it, let me just go through it first. So pull a list of foreclosure-
+[83:26] Like, if I give you, sorry to cut you off, if I give you a website that, like,
+[83:30] all investors use to pull their data, does that help?
+[83:34] Sure, yeah.
+[83:36] Because all, like, what they do to search for their stuff, it's called PropStream.
+[83:40] Oh yeah, I've heard of that.
+[83:42] That pulls all that type of data, like a lot of the investors use it.
+[83:47] Yeah, yeah.
+[83:48] Another thing, there's another website called InvestorLift, right? InvestorLift is where
+[83:54] everybody posts their wholesale deals. Remember I explained wholesaling?
+[83:59] Yes.
+[84:00] So they post their wholesale deals on there. If there's an easier way for my investor to just
+[84:04] look through all those, you know, daily, that could be another thing. InvestorLift.
+[84:13] Wholesale deals are posted on InvestorLift.
+[84:18] Okay, all right, cool.
+[84:27] Okay, okay, okay.
+[84:32] What do you use FollowUpBoss again for? I mean, I could go back and look, but-
+[84:36] I'm going to be honest, it's just provided with my company. I don't use it except my-
+[84:42] we have a lead generation guy in our office. Any leads we get from any of the sources that
+[84:47] we pay for, that's where he uploads them. So it just keeps them stored in there.
+[84:51] But I would like to use it to keep- like, this is the thing, I just don't want to put some like-
+[85:00] active leads in there and it's just too roboty like I feel like it it automates
+[85:06] too much and it sounds too fake and like I personally would rather just text
+[85:11] myself. Right. Can I get the phone? Could I could I log into that with
+[85:18] yourself? Yeah. I'd say that's probably what anything I can log into we should
+[85:25] probably focus on that. All right let me give you let me just text you
+[85:28] information right now. Let me send you the link first.
+[85:44] Because yeah if whatever logins you're able to give me then we don't have to I
+[85:48] mean that'll help with a lot of that'll just give me the information that I need
+[85:53] to like create this stuff.
+[85:58] Also too, I'm sorry actually I'll let you.
+[86:12] It's code blaze 3 for this first Amignite not code blaze 2? No it's 3.
+[86:31] All right cool. How about for follow-up boss? One sec I'm texting you the other
+[86:38] ones. No worries.
+[86:42] Bro yeah this will help so much. Follow-up boss? Dang I don't even low-key know my...
+[86:54] It's okay does it save it? I don't see it in my passwords. All right fuck it don't
+[87:01] worry about it now. Real quick can you just... Oh yeah I do have it. Okay okay.
+[87:12] Okay I'm gonna try that right now. Do you sign in with Google or do you just do
+[87:24] the normal sign-in? Just the normal. RyanZampino.re at gmail.com and then
+[87:35] Cody blaze hashtag 3. Wait can you can you share your screen real quick one
+[87:43] more time? Yeah for what? The download thing. It completed.
+[87:51] Why it's not letting me share my screen? Am I sharing right now? Uh no.
+[87:59] It says application is not responding. Oh no I'm lagging. Oh shit. Close some tabs
+[88:07] maybe on your browser.
+[88:12] Okay hold on.
+[88:27] Come on. No worries.
+[88:32] Oh what's going on?
+[88:41] Okay.
+[88:45] Oh. Hmm. Oh wait a minute.
+[88:51] What is going on?
+[88:59] I'm gonna have to rejoin. All right.
+[89:03] Actually maybe it'll work one sec. It just keeps saying not responding.
+[89:07] Or you can call it what to the to the to slack or to the... Slack is not responding.
+[89:13] Oh okay. Well if you have any of it if you can close any applications that might be
+[89:20] helpful.
+[89:23] Or you can try this I guess. If basically I just need that there's two downloads.
+[89:30] Okay.
+[89:36] Okay.
+[89:42] Okay.
+[89:45] Okay.
+[89:51] Okay.
+[89:57] Okay.
+[90:04] Okay.
+[90:10] Okay.
+[90:00] What is going on?
+[90:03] All right, 1 sec, no worries.
+[91:00] __________________
+[91:06] __________________
+[91:13] ____________________
+[91:21] ________________ ______________
+[91:39] Yo.
+[91:41] Can you hear me?
+[91:44] Yeah, I can hear you.
+[91:45] Alright, share.
+[91:55] What do you see right now?
+[91:57] I see your whole screen.
+[92:00] See my email?
+[92:03] Yep, okay. Oh yeah, what is that?
+[92:07] We'll click here to log in to follow up.
+[92:10] Forward that to me.
+[92:19] Sweet.
+[92:22] That was me trying to log in.
+[92:25] And then, okay, so there's downloads.
+[92:30] Go here. Okay, now what?
+[92:37] Oh, wait, wait.
+[92:40] Wait, which takeout?
+[92:42] You want me to send you it?
+[92:51] Yes, well, only send, only send.
+[92:56] So you see how there's one that says, fuck, okay.
+[92:59] Oh.
+[93:02] Attach the one without the parentheses.
+[93:05] Yeah, that one. Just attach that.
+[93:07] No, no, that one. Yeah, yeah, yeah.
+[93:08] There you go.
+[93:12] Why, did I download the same thing twice?
+[93:14] Yeah.
+[93:15] So you'll have to, it's okay, it's okay.
+[93:19] So which one is this, though?
+[93:21] This is, this is one of the parts.
+[93:22] So I guess you'll have to open up a new tab while this uploads.
+[93:30] Open up a new one?
+[93:31] Yeah, go like open up another Gmail tab.
+[93:34] And go back to that one Gmail about the Google takeout request.
+[93:55] And then, or I don't know, did you download two of the same?
+[94:00] Maybe, can I, can you go back to your downloads folder real quick?
+[94:03] Just so I can see what it's labeled as.
+[94:08] So it's the exact same.
+[94:11] I think I downloaded the second one twice.
+[94:14] Yeah. Okay.
+[94:14] Maybe try downloading the first one.
+[94:30] Yeah, I see it says one.
+[94:31] Oh, it did it instantly.
+[94:35] But that's not, hmm.
+[94:38] Or wait a second, hold on a minute.
+[94:40] Go back to the Google takeout thing.
+[94:46] It says the total request size is 5.25.
+[94:49] Oh, maybe it did.
+[94:50] Maybe it did download it all in one thing.
+[94:52] Like if you go back to the, to the email, like where it's uploading to.
+[95:00] send to me. You see, it says 5.3G, so maybe it got it all, which is good.
+[95:09] Do I not need, I don't need a bunch of these. I guess not, yeah.
+[95:20] Okay, so we just gotta wait? Yeah, we'll just have to wait until that thing is done.
+[95:25] All right, what else? Okay, let's see.
+[95:31] Okay, so follow-up boss, let me...
+[95:44] Okay, okay, cool. I mean, I got into follow-up boss as well.
+[95:50] Is there any other logins?
+[96:06] I'm trying to think what else to use.
+[96:11] I mean, just something that's super small and it's helpful, I could give you something like this.
+[96:17] So, it's actually in the First American Title thing.
+[96:21] It's in the First American Title? Oh yeah, let me log into that.
+[96:29] I'll share my screen too.
+[96:38] Wait, is this it?
+[96:41] Uh, I sent you the link.
+[96:45] Oh. Yeah, but you need, I texted you the link.
+[96:49] Yeah, I see, I see. You need the login link.
+[96:57] So, something that you could add on here.
+[97:01] Username.
+[97:03] Password.
+[97:13] So, something we can add, which I don't know if you can even do.
+[97:25] See the Quick Seller Net Sheet and Buyer Call Sheet?
+[97:28] See the Quick Seller Net Sheet and Buyer Call Sheet?
+[97:31] Like, stuff like that. Like, click the quick.
+[97:34] This gives you an example of what closing costs will be and things like that.
+[97:40] Imagine, see, this is all integrated.
+[97:43] This is, you have to paste the address in.
+[97:46] Imagine it pops up on the side right there with your MLS listing or whatever.
+[97:50] Yeah.
+[97:52] That would be helpful.
+[97:54] So, something like that.
+[97:57] Buyers.
+[98:09] Hmm.
+[98:11] Search for properties.
+[98:13] So, this is from the title company.
+[98:18] Um, Patrick.
+[98:20] Oh, shit.
+[98:27] Hmm.
+[98:30] What's an example address? Do you know one?
+[98:33] 192.66. Fisherman's.
+[98:37] Ben.
+[98:41] Top one.
+[98:57] It works.
+[99:02] Let's do that.
+[99:10] One.
+[99:27] Hmm.
+[99:49] Hmm.
+[99:57] Hmm.
+[100:09] Hmm.
+[100:16] Hmm.
+[100:22] Hmm.
+[100:00] All right, let me see more stuff.
+[100:25] Transaction Desk has all those templates that you use in your emails, right?
+[100:31] No.
+[100:33] It has most of them?
+[100:35] Template? What do you mean, template?
+[100:37] Like all the documents, like you were showing me all these, like...
+[100:41] It has all the contracts, the forms.
+[100:43] Yeah, yeah, like the stuff you fill out.
+[100:47] Yeah.
+[100:47] And, okay, and you use DocuSign just to basically have something to, like, have someone...
+[100:54] Send to be signed, yeah.
+[100:56] Right, okay.
+[100:58] Okay, okay.
+[101:00] Okay, also, let me see.
+[101:02] I took note of a bunch of tools that you normally use.
+[101:05] Let's see.
+[101:12] Um...
+[101:14] Okay, I'm gonna send you, like, this thing in an email.
+[101:24] Okay.
+[101:28] Wait, you're, uh, the thing is ready?
+[101:33] No, no, no, send me something else.
+[101:35] Oh, okay.
+[101:40] I'm sending you an email of just, like, AI's idea.
+[101:45] Like, just ideas that we could add.
+[101:54] Okay.
+[102:00] Here's what I have so far, by the way, of stuff that I've taken note of.
+[102:04] Followup Boss, REI Reply, Transactly, PropStream, FarmingRE, FirstAm, IgniteRE, StellarMLS,
+[102:12] DocuSign, All4Gun.
+[102:14] Oh, do you use GoHighLevel?
+[102:16] Do you use those things, GoHighLevel or All4Gun, still?
+[102:19] No, I don't use any of those.
+[102:24] That was more of the investor side.
+[102:27] Okay.
+[102:34] Like, AI OpenHouse, that would be great.
+[102:37] AI OpenHouse?
+[102:40] Like, look down.
+[102:41] It's not a real thing, but I'm saying this is just AI's ideas.
+[102:44] Like, that OpenHouse thing could be a cool feature.
+[102:48] Um, Inspection Repair, Cost Estimator would be good.
+[102:52] Title and Lean Auto Checker, that'd be huge.
+[102:56] Where?
+[102:58] Just all these ideas right here.
+[103:00] Oh, right.
+[103:01] Do you know how to check that stuff?
+[103:04] No idea.
+[103:04] The title company does it.
+[103:06] Is there tools in this?
+[103:11] These are just ideas, though.
+[103:13] Like, I don't think there's anything, there's nothing in there.
+[103:15] They have to order a lean search, typically.
+[103:18] Oh, okay.
+[103:22] Oh, yeah, these are good.
+[103:24] Contract deadline.
+[103:41] And that the-
+[103:42] Doesn't work anymore tools.
+[103:45] Huh?
+[103:47] Hold up.
+[103:48] Did that thing finish?
+[103:51] Uh, one sec.
+[103:57] Oh, a Post-Closing Nurture Relationship thing.
+[104:09] Like, I'm going to attach more.
+[104:11] It's not happening.
+[104:20] All right, let me see if it downloads.
+[104:24] No, it's still not done.
+[104:25] How much?
+[104:26] How much progress?
+[104:28] It's like, oh, a quarter.
+[104:31] A quarter left?
+[104:33] No, a quarter away.
+[104:35] Damn it.
+[104:36] Okay.
+[104:41] Oh, okay.
+[104:42] Okay.
+[104:57] Let me double check.
+[105:00] So, another thing on MLS, there's a thing in, you know, like, under home and you see
+[105:14] all the tabs where, like, transaction desk is and stuff.
+[105:18] Wait.
+[105:19] Yeah.
+[105:20] External links.
+[105:21] Yeah.
+[105:22] Do you see, like, showing time?
+[105:28] Okay.
+[105:32] Showing time home.
+[105:34] Every single agent uses this to schedule showings.
+[105:37] Okay.
+[105:38] This is good.
+[105:39] Oh, right, right, right, right.
+[105:42] Uses that to schedule showings.
+[105:43] It auto-inputs, like, you type the address in and it auto-inputs all the information
+[105:47] and then you schedule the showings for what availability is there and this is where, like,
+[105:51] every time I have a new listing, I have to set this up for the listing.
+[105:55] It's super quick.
+[105:56] It also notifies the seller if you want to include them to showings to approve or deny
+[106:03] it and it sends us text messages, like, saying yes or no to approve a showing if we're the
+[106:08] list agent and then that's where we also submit for buyers, but that's where all the showings
+[106:15] are handled.
+[106:18] Interesting.
+[106:21] So, you schedule them through here by clicking what?
+[106:32] Schedule showing.
+[106:33] Wait.
+[106:34] Is that on the home?
+[106:35] Wait.
+[106:36] I need to see.
+[106:37] I don't see your screen.
+[106:38] Oh, yeah.
+[106:39] Schedule a showing.
+[106:40] I see.
+[106:41] Yeah.
+[106:42] And then you put in the address and then you schedule a showing.
+[106:43] Can it be any address?
+[106:44] Well, if, no, that one's not on the market, do 2931 Beamwood.
+[106:51] Wait a second, I'm just curious.
+[107:11] What's another or do you know another one off the top of your head?
+[107:19] One sec.
+[107:20] No worries.
+[107:21] Okay.
+[107:22] That is so fucking helpful.
+[107:23] 4388.
+[107:24] Holy shit.
+[107:25] This is perfect.
+[107:26] This pulls all the information.
+[107:27] Contacts,PRICING.
+[107:48] I'm going to have to go through all these tools.
+[108:06] Okay.
+[108:07] 4343.
+[108:08] What?
+[108:09] No, no, no.
+[108:10] Just do 24510.
+[108:11] 24510.
+[108:12] Landing drive.
+[108:13] Damn, yeah.
+[108:29] This is pulling all this information, all the agents.
+[108:34] Oh, this is so nice.
+[108:41] So this shows everything in the market.
+[109:08] Are there any other tools that pull, like where it's like you search for, like I'm just
+[109:21] curious if any of these other MLS tools have any search things, just any sort of searching
+[109:27] component to them.
+[109:28] I'm just curious because I'm curious how they pull their data, IMAP search.
+[109:35] What's that?
+[109:36] No, I don't use that.
+[109:41] Just realist.
+[109:42] Whoa, this thing search tax records.
+[109:57] Something else.
+[109:58] This is all recorded, right?
+[110:00] Yes, holy, sorry, keep going
+[110:05] We something else that would be cool, but it's also something like I want to put into my website. Okay. Why is this thing?
+[110:14] Freaking out um is
+[110:16] like
+[110:18] new construction only homes list
+[110:21] Like I want to be able to pull all the builders
+[110:25] All the communities all the new homes that are being developed. You know I'm saying
+[110:30] Yeah, that's a bit feels a bit more dynamic like homes that have been constructed in the past few years or like actively being
+[110:38] Like they're actively selling them right now
+[110:42] Do you have a way to do that now I
+[110:45] Just search on Google the community or the builder. I mean MLS shows some of them, but it doesn't show all of them
+[110:53] Okay, okay interesting so if you just search like new construction homes near me
+[111:00] Like it'll pull on Google or something
+[111:07] Like that can make an agent's life a little bit easier
+[111:13] Hmm
+[111:15] Yeah, Lenara Pearl State like yeah that that stuff I
+[111:21] Don't really know how to use that thing that you're using I've never been on it. I'm just checking it out listing number
+[111:26] Yeah, so and here's something that is super important to you um go back to your MLS this
+[111:35] Yep, go to the matrix
+[111:37] Oh shit
+[111:41] Search a property
+[111:45] No no no good quick yeah like something listed
+[111:49] This is not only on Zillow, it's a public information everything on it. Okay pause right there. Do you see where it says?
+[111:58] MLS number
+[112:00] MLS
+[112:02] ML number
+[112:04] ML number yeah this thing
+[112:06] Every single property is identified by a specific number that specific number is how you find it
+[112:15] And this is only for active or pending listings, but this is all on Zillow
+[112:20] This is all in realtor.com. It has that ID and like like copy copy that ID right there, okay?
+[112:27] Copy it now click out click home. No no no not you don't want to search on the web click home on
+[112:33] Yeah there
+[112:35] Like the search no still on matrix
+[112:38] Okay, now yeah, they're
+[112:41] It'll instantly pull you to the address mm-hmm, but everything is identified by that thing
+[112:49] So like let's say you go to Zillow you search an address you'll find an MLS number on there somewhere
+[112:56] Interesting okay
+[112:58] It's good to know
+[113:00] Okay, so
+[113:02] I
+[113:04] Yeah
+[113:12] Oh
+[113:17] Ooh
+[113:24] Oh
+[113:26] Um
+[113:36] Another thing to implement so
+[113:39] This is not shared publicly with I mean people know about it, but not as many know about it
+[113:45] You probably use that new Google thing that you used to so when I'm writing those descriptions
+[113:51] If we could have a tap in there like for a listing, okay
+[113:55] I
+[113:56] Upload to AI all of my pictures and then I tell them the type of tone
+[114:01] I want them to talk in I tell them any features to include
+[114:05] And then it auto writes my description
+[114:09] So if we could have like templates like like not templates essentially, but like prompts, you know what I'm saying?
+[114:16] right in this
+[114:17] demeanor right in this demeanor, whatever it is
+[114:21] Include location include this talk about things in the area blah blah blah blah
+[114:25] And then all they do is upload the pictures in the address and boom
+[114:29] We can definitely
+[114:50] You okay
+[115:00] E property watch.
+[115:12] There's so many cool tools in here.
+[115:15] Yeah, just play around with it.
+[115:19] But-
+[115:21] Have you used this thing?
+[115:23] I don't use that now.
+[115:26] You're saying?
+[115:30] Um, yeah, just play around and all those things, see if you could use any of it.
+[115:34] But, um, what other questions for now?
+[115:39] So I gotta get going soon.
+[115:41] Yeah, no worries. Okay, okay. Can you check the upload?
+[115:43] Oh, yeah, yeah.
+[115:45] That's like super important.
+[115:48] Almost there.
+[115:51] Fuck, okay.
+[115:53] Um, go high level, you don't use that nor offer gun, you said?
+[115:59] No, I don't use it anymore. It was like tools for the investor that we could use.
+[116:03] But let's, we'll wait for that with the call.
+[116:07] And the farming RE, you use that for?
+[116:11] Just pull property records, people to search.
+[116:15] Okay.
+[116:16] To pull my expired and canceled address, like once I have the addresses from MLS, that's where I paste it.
+[116:21] And then it'll pull me the name of the owners and I pay for 15 cents, the address and email.
+[116:28] Okay, okay.
+[116:30] Um.
+[116:36] I think this covers a good amount.
+[116:40] I mean, if I, yeah, once I get this, like, because, like, once I get this.
+[116:44] With all of this, with all this, like, login stuff you gave me, and then if I can get these emails, like.
+[116:49] I can start creating it pretty much today, at least start on it.
+[116:55] But, um.
+[116:58] Yeah.
+[117:28] Okay.
+[117:50] When you are looking through my emails, you're going to probably see some stuff from showing time.
+[117:55] On my listings of people requesting to see it, and then it lets me approve or deny it. I don't know if that's important at all, but you'll see some.
+[118:02] Yeah, that definitely helps.
+[118:08] It's good to know this showing time. This is something in stellar. Oh, yeah. Yeah. Okay. I remember where you.
+[118:14] Mention that.
+[118:17] Showing time house.
+[118:20] Builders update.
+[118:29] Oh, damn. I wonder if this is no way.
+[118:41] I don't know. It looks like it's almost those new homes be like new homes being built or new stuff.
+[118:46] Oh, for real. Yeah, like, like, like to be built home and you can see this kind of looks like a generated, like, wait, go up, go up. Yeah, that's exactly how it's supposed to look.
+[118:56] Can you search like a zip code or something? Oh, Austin, Texas, go to Tampa.
+[119:01] Damn convenient. Let's Tampa, Florida.
+[119:06] Builder, I guess.
+[119:09] South Tampa urban collection. I'm assuming that's like the.
+[119:15] Yeah, I've seen this one.
+[119:20] I didn't know you could do that. Okay, well, that's cool. We could export it for new homes right there. Yeah, that's definitely helpful.
+[119:32] But also, like, we have to obviously we're going to have things in there. Like, the main tool is like, I guess, having an assistant. Right.
+[119:40] But.
+[119:41] Yeah, we have to keep it very different from stellar MLS because then they're like, all right, well, I'll just use stellar like for most of this stuff because it's all in one in there anyway. So it's got to be different. Yeah.
+[119:52] Yeah.
+[119:57] How do we get into coding?
+[120:00] Bro, you want to know, you want to, I, I, so September 20, September, literally three
+[120:08] years ago, I swear on this exact day in 2022, like, like, damn, this is, this is the day,
+[120:16] like literally I was like, okay, fuck it.
+[120:18] I'm going to fully commit to, to learning programming and software engineering and try
+[120:22] and get a job.
+[120:23] So I just basically I was at the time I was working as like a security guard and, um,
+[120:30] and so I was just, I had a lot of time to kind of like sit around sometimes.
+[120:34] And so I actually changed to doing night shifts from, from, uh, yeah.
+[120:41] And so I could like study and then I'd saved up a bunch of money for rent.
+[120:44] I just basically needed to get like a better thing because at the time, like I was trying
+[120:49] to do this trading thing, but it was not like, I felt like my environment was not good enough.
+[120:53] So I was like, okay, I need to get, I need to first make money and then I need to get
+[120:56] into a new environment.
+[120:57] And my mindset was all, if I learn how to program, I can create a robot and also I could
+[121:02] get a remote job.
+[121:04] And then, so then it would just be perfect and it would be ideal.
+[121:07] And then I saved up money until new year's and I paid off like six months worth of rent.
+[121:12] And then I just literally spent it studying like straight studying.
+[121:16] And so, cause I'd quit my security chart, the security guard job.
+[121:20] And then I spent the studying and then this company I work for now.
+[121:24] So we, there's these people that what we do is basically like, basically there's a shit
+[121:33] load of data centers in Northern Virginia.
+[121:36] And um, like there is a fuck load of data centers.
+[121:41] It's, it's like, like most of the world's internet goes through the data centers in
+[121:45] Northern Virginia.
+[121:46] And so they're constantly building them.
+[121:49] And on these construction sites at the entrances and exits, they'll have these people sitting
+[121:53] in these booths.
+[121:56] And they're called access control officers.
+[121:59] And actually, and that's what I did.
+[122:03] And I'm trying to find a photo, but I sat in one of these booths and oh yeah, here it
+[122:11] is.
+[122:12] It's right here.
+[122:13] So I sat in one of these booths here and I would scan people in and out, that's my, that
+[122:26] was my car.
+[122:28] And um, for this Microsoft data center here in the background.
+[122:31] And so, and then I saw this opportunity, this company that I work for.
+[122:35] So what this company that I work for does is basically there's a shit load of workers
+[122:38] that'll come on a site per day, like up to thousands of workers in one day.
+[122:43] And so the general contractors want to keep track of all those workers.
+[122:46] So then, um, what they do is they'll hire our company and we'll like issue badges and
+[122:51] stuff and like kind of just do access control and give that, like give reports of like how
+[122:57] many workers were on site and like for how long and like, so they can properly invoice
+[123:02] whatever the subcontractors.
+[123:04] And so, and so this company is like all about the technology, they have like an app.
+[123:07] And so at this point, when I started working this job, it was nine months that I'd been
+[123:11] learning, um, just software programming.
+[123:16] And I'd had no idea, like, dude, I graduated literally, I almost did not graduate.
+[123:19] I graduated with like a 2.0 GPA and I didn't go to college at the time.
+[123:24] And uh, and so I was like, fuck, I'm going to have to work for free.
+[123:28] And so I was trying to basically, so I had to, yeah, I ran out of money and so this is
+[123:32] why I got this job.
+[123:33] But I saw an opportunity because this company is all about technology, but for some reason
+[123:38] they were using these like pencil and paper, uh, like logs, like to track deliveries with,
+[123:44] like it looked like this here.
+[123:48] And so, oh yeah, it looked like, it looked like this right here, shit.
+[123:57] You can see that.
+[123:58] Paper.
+[123:59] Yeah.
+[124:00] Yeah.
+[124:01] But, um, and so I was like, and so I saw a perfect opportunity.
+[124:03] I was like, you know what, I'm going to create a, I'm going to, I'm going to create a, and
+[124:07] the company is like kind of rapidly growing, kind of startup ish, but I would say a little
+[124:10] bit bigger than a startup.
+[124:12] And so, um, so I was like, I'm going to create a digital, I'm going to use the skills I learned
+[124:16] to create basically a digital version of this thing.
+[124:20] And then I'm going to try and use it as leverage to like, cause I fuck this job sucked, man.
+[124:26] I was like, I, cause I put all, I was working like 12 hour or 15 hour shifts on like Saturday
+[124:32] and Sunday or like, and I was, cause I was trying to squeeze all my hours into the weekend.
+[124:37] So that way my week could be free.
+[124:38] And then I was going to go to some other company and be like, Hey, can I work for you for free
+[124:42] and earn a software engineering position or whatever?
+[124:45] But then, but then I saw this opportunity with this thing.
+[124:48] So I created it.
+[124:50] And then, um, I created a, I created a, uh, a, uh, that's my friend on his bill.
+[124:58] Um, I created this.
+[125:00] this solution, and then I demoed it, and they literally, like, uh...
+[125:10] Fuck, where is it?
+[125:14] Like, I basically, so the day I was done, the day I was done, that, um, I, like, I, like, made this,
+[125:22] like, this video, and, like, I made a demo, like, of a live version they could go, and they could
+[125:26] test for themselves, and then, basically, I, like, called, I had my immediate, like, uh, advisor, or
+[125:33] whatever, or my immediate boss come on, like, I called him to ask him to come on to the site, and
+[125:37] this guy was cool, he was only, like, a year older than me, and so I had him, like, my idea was to
+[125:42] demonstrate it to him, and then also send a text message to this HR guy, and, um, and so, and I
+[125:49] didn't even realize at the time, but this guy was, like, secretly recording, or I, I just wasn't aware
+[125:53] that he was recording, but I, I demoed the solution, like, in the booth. So, basically, what I was thinking
+[125:58] is, rather than having these, rather than having these, which I feel are not as efficient as
+[126:05] something like this, is what if we had a... Yeah, but, basically, they, um, they had these iPads at each of
+[126:12] the booth, like, when you'd scan a worker, it showed if the worker was, like, accepted or not, and so I was
+[126:16] showing how, like, you could use the iPad to just, to, to do the deliveries, rather... Yeah, it took me, like, I
+[126:23] started it on a paper and pencil, and so I was showing, and then, man, like, literally, it was so nice, like,
+[126:30] the ball, the ball basically got rolling directly after this, like, I, I sent a message, this long
+[126:36] fucking message to this guy, like, it was a huge long message, here's a link, here's the link to the
+[126:43] code, here's a video of how it works, and he was, like, this is extremely impressive, so I'm sending
+[126:47] this to our CTO now, please stand by, I will ensure you find a role in tech, and then, from this point on,
+[126:52] basically, I sent this on June 23rd, and by, uh, by, like, two hours later, I had an, I, the, this guy, David,
+[127:05] he had... That is, dude, that is crazy! Right, bro? I know, it literally felt like God was pulling me
+[127:12] straight out of the trenches, man, like... That was nuts! Right? Like, man, I'm so fucking lucky, man, it was so,
+[127:21] like... So, they should have fucking, like, you lucky could have just, like, sold the software
+[127:26] off, or... I know, I know, I mean, but I didn't really know too much about programming at the time, but, like,
+[127:31] man, like, my resume looked like shit, this was literally my resume,
+[127:36] Allied Universal, Unarmed Security Guard... So, what do you typically need to get hired for that job?
+[127:41] Bro, they, like, a computer science degree, and, like, normally, normally... So, that just goes to show you,
+[127:47] you just fucking learn it. Really, literally, like, normally, the pipeline for, is, is, you go to college
+[127:54] during college in summertime, at least in the last two years, like, in the last two summers, you'll do
+[127:59] some internship at a company, and then that internship is, like, a pipeline that kind of
+[128:03] transfers into a job by the time you graduate. That's normally how it works, and people get
+[128:07] computer science degrees and stuff, but, like, bro, like, yeah, literally, this was, this was insane, like,
+[128:14] and, yeah, literally, it goes to show you, dude, yeah, by Monday, by Monday, like, two hours later,
+[128:21] at 10 48, because I sent the original message at, like, 10, I had this interview, okay, let's do
+[128:27] Monday at 10 a.m., and then by July 5th, I had, I had, for sure, that's when I, like, started officially
+[128:34] working, and so, as, like, a, fuck, dude, it was so, I'm so fucking thankful, because the dynamic changed,
+[128:41] like, crazy, because then I'm working remote, I'm not, like, I'm not, like, a wage worker, I'm not, like,
+[128:47] I'm not, like, you're salaried, yeah, salaried, I'm not having to get, like, bitched around by some, like,
+[128:53] like, people, and I hope they pay you good after all that, yeah, I mean, they started me off at, like,
+[128:58] 60k, I still technically make 65k, which I definitely could have gotten a raise by now,
+[129:03] but I'm purposely doing it, because I've, honestly, I think this company, like, I'm, we're currently
+[129:11] working on creating this new product, basically, like, bro, we could go so hard with the, there, hold on,
+[129:19] where,
+[129:25] can you, can you see me? Yeah. Like, I'm working on creating this,
+[129:34] I've been going so hard in software, like, trying to create this,
+[129:41] I'm creating this, like, this, like, new thing, basically, basically, I'm trying to create,
+[129:48] you know, an AirTag? Yeah. I'm trying to create, like, think, like, an enterprise level of AirTag,
+[129:54] like, AirTag is only so customizable, the app is really nice, though, like,
+[129:58] if you go into the Find My app on your iPhone,
+[130:00] phone it's like I can see all the devices and stuff I'm trying to create a
+[130:04] version of that but where you can literally like track the history of
+[130:08] where it is in real time and like and like and so yeah and but yeah that's
+[130:17] part of the reason that I'm trying to like like I could have gotten a raise
+[130:20] right now but there's some loopholes that you can take advantage of because I
+[130:25] basically want to do what you did before essentially I'm doing the exact same
+[130:29] thing but with hardware and with all like with like 10x the times the skills
+[130:33] exactly you're a genius but my brain would never even work in that direction
+[130:42] like that is so crazy but yeah bro like dude yeah like I like I'm going the past
+[130:50] six months I have been learning hardware so crazy like I've created these custom
+[130:55] PCBs and stuff like I'm testing different things and whatnot but I'm
+[130:59] trying to create basically a final like like I've learned so much shit about
+[131:04] like just about like how to design like how to design like just like circuits
+[131:13] and like yeah I'm trying to learn basic I want to know exactly how a computer
+[131:18] works down to the very bit down to how like the atom like down to the silicon
+[131:22] like how how like yeah just like how it works like I got this whole I'm trying
+[131:28] to see if I could like show you but I got this like whole setup basically like
+[131:34] all this stuff like 3d printer I got this big whiteboard I have this like
+[131:38] this thing is called an oscilloscope it's pretty cool it measures voltage
+[131:42] over time you can use it to like probe like probe the actual like lines of
+[131:48] something but like um but yeah but who knows maybe we could maybe if there's
+[131:54] ever a need for hardware like it'd be cool as when you're talking about that
+[131:57] mailer idea I was thinking damn I wonder if I could I wonder if I could uh I
+[132:02] wonder if there's a way we could just create like an auto automatic I mean you
+[132:06] know so one thing that someone created was an electronic lockbox and that's
+[132:12] actually smart yeah that's what we use almost on every single listing they're
+[132:17] like a hundred and something dollars for each one but it's all Bluetooth and
+[132:21] when and only an agent who pays for the app which is $15 a month only agents who
+[132:26] pay for the app can open up the lock boxes and it's based on a CBS code CBS
+[132:32] like CBS I don't know exactly what that means but it's just like a designated
+[132:40] code as if it's a normal lockbox but it's so you type it into the app like a
+[132:44] virtual code right and that's how the lockbox opens and the keys are inside
+[132:48] that's so easy to create like I know someone did that and they are an
+[132:52] absolute multi-millionaire no way yeah every agent ever uses it that's crazy
+[133:01] bro yeah if you think of any like Bluetooth is so simple like that's some
+[133:05] simple stuff like that it's really simple to create something with
+[133:08] Bluetooth and just make some damn we got a brainstorm more like if you have any
+[133:12] ideas keep those in mind for hardware like we can that's the thing like men
+[133:16] like yeah we can go that's why I think these skills are so important because we
+[133:19] can now like we can branch out into so many different things you know damn bro
+[133:25] there's so much potential right like you you personally have so much potential I
+[133:29] appreciate that I think you do as well too you're young how old are you you're
+[133:34] like 20 still yeah that's good man that's very good like it's good that
+[133:39] you're getting into this at such a young age like yeah I think that's
+[133:43] extremely beneficial like so like eventually I want to do like development
+[133:47] so I wonder if there's like things that you could do for that too like it's yeah
+[133:51] there's a lot like there's a lot I want to do within the space like I don't want
+[133:55] to be a realtor like that's just it's just it's just a it's just a place
+[133:59] you're in right now to get to the next yeah and it's like it's honestly good
+[134:03] money for like very like it's more like lump-sum checks versus like a yearly
+[134:09] salary or a you know hourly job or whatever it is so like I feel like I
+[134:13] can make a lot in a short amount of time and then invest it into something that I
+[134:16] truly want to do mm-hmm so it's good entry but yeah we got to keep just
+[134:22] brainstorming I think definitely like this this is a good start whatever you
+[134:26] could build out with this and then we just continue to just branch it I mean
+[134:29] eventually something to work yeah yeah no yeah right either way you're
+[134:34] definitely gonna fucking build something and sell it for millions of dollars yeah
+[134:39] that is crazy that your brain works like that like me sitting in that thing in
+[134:44] that like let's say I was in that role of that job like we're sitting in there
+[134:49] and just checking people in I would have never in a million years thought to
+[134:54] create something to simplify that or like that is just crazy bro you'll have
+[134:58] like a crazy story
+[135:00] for you to go along with all this too.
+[135:02] Yeah, I don't know, I feel like most people,
+[135:06] it was, I don't know, it seems just so obvious.
+[135:09] And this was, dude, like, life before this was,
+[135:12] like, it's crazy, it's just so crazy
+[135:14] how much it boosts your confidence.
+[135:16] Yeah.
+[135:17] You know, like.
+[135:18] But, like, you gotta, like, one thing is you just have
+[135:22] to act on every idea you have now,
+[135:24] because you never know what idea's gonna, you know, blow up.
+[135:28] That's very true.
+[135:30] Like, think about if you just sat in there
+[135:32] and you thought about that idea and you never did it
+[135:34] and you never brought it to the higher ups
+[135:36] or HR or anything, like,
+[135:37] you'd still probably be sitting in there.
+[135:39] I know, that's exactly right, yeah.
+[135:40] Like, you just have to act on those ideas.
+[135:42] So anything you think of, bro, just continue to do it.
+[135:45] Yeah, that's what I'm trying, yeah, that's the goal.
+[135:47] Because I feel like there's a lot of people
+[135:48] who have the, like, who have the knowledge
+[135:52] to build something, but they just don't act on it.
+[135:55] I feel the same way.
+[135:56] Like, I think about that a lot, too.
+[136:00] Like, I get ideas all the time,
+[136:02] but I just don't know how to do anything.
+[136:05] Like, move forward with it, go about it.
+[136:08] Right.
+[136:09] Anything like that.
+[136:10] And that's just, you know, the main thing.
+[136:11] But, I mean, they say the biggest pain
+[136:14] through real estate is in graves, is a cemetery,
+[136:17] because all the billion dollar ideas.
+[136:21] Damn.
+[136:22] That people didn't act on.
+[136:23] Yeah, that's why I'm thinking,
+[136:25] that's why I'm like, yeah, like the other,
+[136:29] I don't know, the other week it was just,
+[136:30] I was just thinking about it.
+[136:32] Like, one thing, I literally wrote this down,
+[136:34] like, on this big whiteboard.
+[136:35] You probably can't see it.
+[136:37] But I wrote this bullet of, like,
+[136:39] I write this stuff just to, like,
+[136:40] I guess it's not affirmations, just shit to remember.
+[136:43] But one of the bullets I put was, like,
+[136:44] you have to understand that this opportunity
+[136:46] is temporary and will close at some point.
+[136:47] And I was talking about this, like, this hardware thing.
+[136:50] But then I was thinking.
+[136:51] There's people working on stuff every day.
+[136:53] Exactly.
+[136:54] Like, there's someone out there, like,
+[136:56] and so that's why I was thinking, like, damn,
+[136:57] we gotta, like, I wanna take this real estate idea
+[137:02] real seriously, because, because, bro,
+[137:05] it's actually, like, I'm mind boggled.
+[137:07] Like, I don't know if you watched these fucking videos.
+[137:11] So do you truly see, like,
+[137:13] see a potential in this real estate stuff?
+[137:15] Yes, listen to, look at this, look at this.
+[137:18] Okay, here's the thing.
+[137:19] This is what is fucking, like,
+[137:21] this is where I'm just like, this is so, I don't understand.
+[137:25] I go to, like, can you still see the screen?
+[137:27] Yeah, yeah.
+[137:28] You see TransAkli things?
+[137:29] So, like, look, if you just go to their videos,
+[137:31] you can see interview with the,
+[137:33] with transaction coordinator,
+[137:34] interview with transaction coordinator.
+[137:36] So, and then if you click on this, this short right here,
+[137:40] listen to the first.
+[137:41] Start out by telling us a little bit
+[137:42] about what TransAkli does for.
+[137:44] This guy's the CEO.
+[137:45] His name is Ryan whatever.
+[137:47] For agents.
+[137:48] We are the largest, I would say,
+[137:50] tech enabled transaction coordinator platform.
+[137:52] That's not all that we've really set out to do, though.
+[137:55] So, at the core of what we are,
+[137:56] we're a technology company.
+[137:58] We aim to integrate and automate a lot of what.
+[138:01] He says they're a technology company.
+[138:03] He says they're the biggest one.
+[138:04] Yet it's all, it's not, it's not,
+[138:07] it's like there's not technology.
+[138:09] These people, there's physical people
+[138:10] that he has doing the work.
+[138:11] Like, it's like, and just with what you're showing me,
+[138:15] it's like, like, it is so, like, bro, to be able.
+[138:20] Like, he's hiring people to, like, fill these roles.
+[138:25] I know, think about that.
+[138:26] Think about how many transaction coordinators he,
+[138:30] like, he hires them remotely.
+[138:32] And that's what, apparently from this interview,
+[138:34] that's what this.
+[138:35] Which, if we wanted to scale,
+[138:36] we could get to, like, do that.
+[138:37] But AI could also, you know, take the role of it.
+[138:41] I know.
+[138:42] Even, like, more, like, dude, yeah.
+[138:43] Like, I totally see.
+[138:46] It's just, and also, too, just taking a look at, like,
+[138:50] I can automatically tell, like, instantaneously,
+[138:53] just this.
+[138:54] Bro, dude, this is, like, another thing.
+[138:56] Let's say we build this so good out,
+[138:59] and it still uses all the things that Stellar MLS does.
+[139:03] We'll go to the fucking National Association of Realtors
+[139:05] and sell it to the board.
+[139:07] That's what.
+[139:08] And they'll put it into their systems of Stellar MLS.
+[139:10] It could be another feature on there.
+[139:12] Yeah.
+[139:13] Like, it could, like, there's no, like, limit.
+[139:15] Like, we could really bring it to whatever we want,
+[139:17] and it's just, you know, getting it to be correct
+[139:21] and different than all the other ones.
+[139:23] Exactly.
+[139:24] Exactly.
+[139:25] Like, it has to be fully functional, and, you know.
+[139:27] Part of the reason, too, I feel like I see
+[139:29] so much potential is, as I've been in this software space,
+[139:34] I keep up with, like, a good amount of software news
+[139:36] and whatever, and, like, dude, the amount of YCs,
+[139:40] the amount of fucking, what is it, YC again?
+[139:44] Like, the amount of, or sorry, the amount of,
+[139:47] what's the term for it?
+[139:48] Damn it, I can't think of it right off the top of my head.
+[139:51] But the amount of,
+[139:54] the amount of, like, companies that are willing to,
+[140:00] the amount of like investor companies
+[140:06] that are willing to throw money at like,
+[140:08] oh yeah, fucking venture capital, VCs.
+[140:11] Startup, yeah, startup, yeah, yeah, yeah.
+[140:13] Like for example, let me show you something.
+[140:15] It's like recently especially,
+[140:17] it's crazy like the amount of money
+[140:19] that people will throw at something.
+[140:21] Like for example, I don't know if you know
+[140:22] what this thing called Loom is.
+[140:24] Basically, this is like a screen recorder,
+[140:27] but this company, the guy that created this,
+[140:31] he literally sold it for $946 million or something like that.
+[140:37] Oh my gosh.
+[140:39] And dude, it's a screen recorder.
+[140:40] Like it just uses Chrome's like.
+[140:42] Something simple.
+[140:44] Dude, yeah, like I literally,
+[140:47] it's this guy, Loom Founder.
+[140:51] This guy, Vinay.
+[140:52] Like I was watching some interviews
+[140:54] and even he himself, he was like,
+[140:56] it's just a screen recorder.
+[140:58] But this guy made like $60 million off of it.
+[141:01] Like, and this is like.
+[141:02] That is so crazy.
+[141:03] It's just crazy.
+[141:04] It's insane.
+[141:05] And for example, FollowUpBoss.
+[141:06] I was looking at FollowUpBoss' thing.
+[141:09] They were acquired by Zillow in 2024.
+[141:12] Yeah.
+[141:13] Look at this, FollowUpBoss, Crunchbase.
+[141:18] In 2024,
+[141:20] they were acquired by Zillow, sorry, 2023 for 400 million.
+[141:26] Oh my gosh.
+[141:27] And you know, like the platform,
+[141:29] like it's just like, it's okay, but it's like.
+[141:31] Yeah.
+[141:32] But the fact that it was acquired for 400 million.
+[141:35] 400 million, bro.
+[141:37] That's what I mean.
+[141:39] Give me fricking 10 mil.
+[141:42] I know, dude, like, but it's, yeah.
+[141:46] I mean, what I think is a good idea
+[141:51] is let's keep the realtor thing
+[141:55] and the investor thing as separate softwares, essentially.
+[141:59] I feel like we focus on the realtor one first
+[142:02] and then let's say whatever we build it up.
+[142:06] And then I think the investors
+[142:07] could have their own entire thing.
+[142:09] That's a completely different niche
+[142:11] because investors work differently.
+[142:14] Like the way the process works is so much different
+[142:16] and we just keep it separate, in my opinion, for that.
+[142:22] That's valid.
+[142:23] Okay, yeah.
+[142:24] That makes sense.
+[142:25] Yeah, I think it's good too.
+[142:26] Like it'd be two separate companies that you sell off.
+[142:28] That's true.
+[142:29] That's true.
+[142:30] That's very true.
+[142:32] And keep looking at the big dogs like Zillow.
+[142:36] What else can Zillow use that would, you know,
+[142:40] they would buy for $400 million?
+[142:43] Like follow-up boss,
+[142:45] like that's something that's not even that big,
+[142:47] but like these bigger, bigger companies,
+[142:50] that's what we have to face.
+[142:51] We start small.
+[142:52] We're chasing my company first for some clients.
+[142:55] And then we just go for the big dogs.
+[142:58] I just, I just, yeah, like you said.
+[143:00] Exactly what you did sitting in that thing.
+[143:02] Yes.
+[143:03] Dude, that's-
+[143:04] Exactly what you did.
+[143:05] That's exactly why I see it.
+[143:06] Like that's exactly, you asked like why I,
+[143:09] like do I really see it?
+[143:10] Like, yes.
+[143:10] And it's literally directly from that experience.
+[143:13] It's just so, think about it logically.
+[143:16] If you have a product that does the same thing,
+[143:19] but better at a better price, it-
+[143:21] It sells itself.
+[143:22] You literally logically can only,
+[143:24] like it only makes sense to go with that product.
+[143:26] It would be stupid for you to not go with that product.
+[143:29] So we just simply have to do that.
+[143:31] And like, and then like, yeah, going back to-
+[143:33] And the deeper we get into it, the more ideas will pop up.
+[143:36] Exactly.
+[143:37] We just need something to build for right now.
+[143:38] And then we can iterate off of it.
+[143:41] Yeah.
+[143:41] But bro, like looking at this,
+[143:44] like when you, like if you ask if I see potential,
+[143:47] like yes, like there's, it's,
+[143:51] I'm just so surprised that like,
+[143:54] this is, to me, this is thrown together by,
+[143:58] in fact, I might know what this is using too.
+[144:01] Like what soft, like this is just something
+[144:03] that looks like it's thrown together
+[144:04] by someone who kind of half knows how to do software.
+[144:07] But like, it's like, it almost,
+[144:09] this looks all in touch to me is what I'm saying.
+[144:11] Like there's so much room to create so much better stuff
+[144:14] and like have everything integrated.
+[144:16] Exactly.
+[144:16] And then boom, we'll go to the board.
+[144:18] Exactly.
+[144:19] Exactly.
+[144:21] So a hundred percent.
+[144:24] Well, we got to get on another call with Ronan.
+[144:26] We'll keep, we'll start updating.
+[144:28] Let me know what other questions you come up with
+[144:30] as you're going through it.
+[144:31] Okay.
+[144:32] Let me see if that thing downloaded.
+[144:34] Yeah, yeah.
+[144:34] Can you please check?
+[144:36] Oh my God.
+[144:37] Is that error uploading server rejected?
+[144:45] What does that even mean?
+[144:51] Okay, okay.
+[144:56] Maybe try uploading it directly to your Google Drive.
+[144:59] Click on the, click on.
+[145:00] Google Drive or click on those dots at the top right. Here? Yeah, Drive.
+[145:15] Fuck. Or actually upload it to Slack. Upload it to Slack. That would be
+[145:24] perfect. How do I do that? Just click and drag it. Or you can also, there's like a...
+[145:30] There you go. Upload from computer.
+[145:36] What is it? I'm just gonna attach both. Too large. What the fuck? Wait, hold on. Let's see. Or do you have a
+[146:01] Dropbox? Yeah. Could you could you throw it on there real quick?
+[146:15] Fuck, I know this is annoying, but like literally if I get this I can I can
+[146:20] start building. That's why it's so, that's why I feel like it's, well yeah, that's
+[146:25] why it's so important in my opinion. Like as soon as I, yeah, as soon as I get it I
+[146:34] can start building stuff.
+[146:55] Click.
+[147:08] Damn it. 33 minutes? Fucking unless, yeah, I guess. I mean could you, when it's done,
+[147:25] could you do that? Unless. What if I just do this? Or try, try, try right-clicking.
+[147:32] Okay, where it says download again. Try this. Right-click on the link. Maybe, maybe
+[147:39] copy link. Copy link. Send it in Slack. Let's see if it...
+[147:46] Okay, okay, this is it.
+[148:05] Damn it, it didn't work. Let me see if, can you share?
+[148:16] What if I just, yeah, it's not letting me. I'm trying to see. Can I forward the email to you?
+[148:33] You can try. I mean I'll try clicking it.
+[148:46] Okay, I'm clicking it. It's trying to have me log in. So now. Okay, just honestly log
+[149:06] into my email. Okay. Next. All right, let me scan it. I'll scan it. Damn, you can do that? Yeah.
+[149:28] I'll log out once it's done.
+[149:36] Put try another way. Try another way. Bottom right? No, no, no. Password.
+[149:53] I can try the QR code and take a photo and just, if you want.
+[150:00] It's gonna make you log in anyway.
+[150:03] I mean, I don't care though.
+[150:05] One sec, just don't hack my email.
+[150:08] Trust me, I swear I won't.
+[150:11] I'll only use it to download this.
+[150:19] Why is it not working?
+[150:20] Google, okay.
+[150:26] Password, okay, it should be Cody Blaze hashtag three.
+[150:29] Try that.
+[150:35] Okay.
+[150:37] No?
+[150:38] No.
+[150:39] Cody B-L-A-Z-E hashtag three.
+[150:48] Oh wait, nevermind.
+[150:50] Oh, it worked, okay.
+[150:51] Oh, it's confirming me, okay.
+[150:54] Yes, it's me.
+[150:55] 36, 40, 22.
+[150:57] Oh, 36.
+[150:59] Okay, fuck yeah.
+[151:02] All right, so just download it through there.
+[151:06] Let me cancel mine.
+[151:07] Damn, it's having me do it again.
+[151:11] Damn, that's nuts.
+[151:13] Should I click cancel and do the password again?
+[151:16] Let me try it real quick.
+[151:21] Yeah, I did the password.
+[151:25] More ways to verify.
+[151:27] Oh, tap yes on phone and tablet.
+[151:31] It's 46.
+[151:38] Okay, hold on, I have to do one more.
+[151:49] Wait, wait.
+[151:53] Okay, it's working.
+[151:54] Okay, as soon as this is done, I'll log out.
+[151:56] Damn, bro, you got some shit internet, no offense.
+[152:00] I'm in a hotspot and it can do it in eight minutes.
+[152:07] But yeah, as soon as this is finished, I'll log out.
+[152:11] And then, yeah, we'll have to get on a call with Ronan
+[152:15] and if I do have more questions, I'll just hit you up.
+[152:19] Okay, sounds good.
+[152:20] All right, man, sounds good, thank you.
+[152:22] All right, take it.
+[152:23] All right, see ya.
+[152:26] Bye, everyone.
