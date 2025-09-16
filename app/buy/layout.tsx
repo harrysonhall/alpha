@@ -15,11 +15,8 @@ const generalMenuItems = [
 
 const clientMenuItems = [
   { name: "Details", count: null },
-  { name: "Timeline", count: null },
-  { name: "Properties", count: null },
-  { name: "Offers", count: null },
-  { name: "Communication", count: null },
-  { name: "Documents", count: null }
+  { name: "Documents", count: null },
+  { name: "Properties", count: null }
 ];
 
 const contractMenuItems = [
