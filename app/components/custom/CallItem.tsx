@@ -1,6 +1,6 @@
 export default function CallItem() {
   return (
-    <div className="flex flex-row gap-[16px] items-center pl-[48px]">
+    <div className="flex flex-row gap-[16px] items-center pl-[56px]">
       {/* Icon */}
       <div className="w-[32px] h-[32px] bg-[rgb(10,10,10)] border border-[rgb(41,41,41)] rounded-full grid place-items-center">
         <svg version="1.1" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 18.4375 22.334" width="12" height="12">

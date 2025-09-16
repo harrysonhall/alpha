@@ -2,6 +2,10 @@ import Comment from '@/app/components/custom/Comment';
 import CallItem from '@/app/components/custom/CallItem';
 import Text from '@/app/components/custom/Text';
 import Document from '@/app/components/custom/Document';
+import Email from '@/app/components/custom/Email';
+import Divider from '@/app/components/custom/Divider';
+import Appointment from '@/app/components/custom/Appointment';
+import Property from '@/app/components/custom/Property';
 
 const clientsData: {[key: string]: any} = {
   "1": { name: "Sarah Johnson" },
@@ -24,18 +28,27 @@ export default function BuyerOverview({ params }: { params: { id: string } }) {
         <div className="flex-1">
           {/* First Section - Activity */}
           <div>
-            <div className="text-white font-bold mb-[11px]" style={{ fontSize: '24px' }}>
+            <div className="text-white font-bold mb-[45px] !text-[24px]">
               Activity
             </div>
             <Comment />
+            <Divider />
             <CallItem />
+            <Divider />
             <Text />
+            <Divider />
             <Document />
+            <Divider />
+            <Appointment />
+            <Divider />
+            <Email />
+            <Divider />
+            <Property />
           </div>
 
           {/* Second Section - Timeline */}
           <div className="mt-[24px]">
-            <div className="text-white font-bold mb-[11px]" style={{ fontSize: '24px' }}>
+            <div className="text-white font-bold mb-[11px] text-[24px]">
               Timeline
             </div>
             <div className="bg-[rgb(10,10,10)] border border-[rgb(41,41,41)] rounded-[6px]">
@@ -44,20 +57,19 @@ export default function BuyerOverview({ params }: { params: { id: string } }) {
                 {/* Progress Bar */}
                 <div className="w-full h-[6px] rounded-[9999px] bg-[rgb(31,31,31)] relative">
                   <div 
-                    className="absolute top-0 bottom-0 left-0 h-[6px] rounded-[9999px] bg-[oklch(0.717_0.1648_250.794)]"
-                    style={{ width: '60%' }}
+                    className="absolute top-0 bottom-0 left-0 h-[6px] rounded-[9999px] bg-[oklch(0.717_0.1648_250.794)] w-[60%]"
                   />
-                  <div className="w-[12px] h-[12px] rounded-[9999px] absolute top-[50%] transform -translate-y-[50%] z-10 bg-[oklch(0.717_0.1648_250.794)]" style={{ left: 'calc(20% - 6px)' }}></div>
-                  <div className="w-[12px] h-[12px] rounded-[9999px] absolute top-[50%] transform -translate-y-[50%] z-10 bg-[oklch(0.717_0.1648_250.794)]" style={{ left: 'calc(40% - 6px)' }}></div>
-                  <div className="w-[12px] h-[12px] rounded-[9999px] absolute top-[50%] transform -translate-y-[50%] z-10 bg-[oklch(0.717_0.1648_250.794)]" style={{ left: 'calc(60% - 6px)' }}></div>
-                  <div className="w-[12px] h-[12px] rounded-[9999px] absolute top-[50%] transform -translate-y-[50%] z-10 bg-[rgb(31,31,31)]" style={{ left: 'calc(80% - 6px)' }}></div>
+                  <div className="w-[12px] h-[12px] rounded-[9999px] absolute top-[50%] transform -translate-y-[50%] z-10 bg-[oklch(0.717_0.1648_250.794)] left-[calc(20%-6px)]"></div>
+                  <div className="w-[12px] h-[12px] rounded-[9999px] absolute top-[50%] transform -translate-y-[50%] z-10 bg-[oklch(0.717_0.1648_250.794)] left-[calc(40%-6px)]"></div>
+                  <div className="w-[12px] h-[12px] rounded-[9999px] absolute top-[50%] transform -translate-y-[50%] z-10 bg-[oklch(0.717_0.1648_250.794)] left-[calc(60%-6px)]"></div>
+                  <div className="w-[12px] h-[12px] rounded-[9999px] absolute top-[50%] transform -translate-y-[50%] z-10 bg-[rgb(31,31,31)] left-[calc(80%-6px)]"></div>
                 </div>
               </div>
               
               {/* Completed and Incomplete sections */}
               <div className="flex flex-row border-t border-[rgb(41,41,41)]">
                 <div className="pl-[16px] pr-[16px] pt-[16px] pb-[16px] flex-1 min-h-[200px]">
-                  <div className="text-white font-bold" style={{ fontSize: '24px' }}>
+                  <div className="text-white font-bold text-[24px]">
                     Completed
                   </div>
                 </div>
@@ -66,7 +78,7 @@ export default function BuyerOverview({ params }: { params: { id: string } }) {
                 <div className="w-[1px] bg-[rgb(41,41,41)] self-stretch"></div>
                 
                 <div className="pl-[16px] pr-[16px] pt-[16px] pb-[16px] flex-1 min-h-[200px]">
-                  <div className="text-white font-bold" style={{ fontSize: '24px' }}>
+                  <div className="text-white font-bold text-[24px]">
                     Incomplete
                   </div>
                 </div>
@@ -76,77 +88,78 @@ export default function BuyerOverview({ params }: { params: { id: string } }) {
         </div>
 
         {/* Second container - fixed width */}
-        <div className="w-[296px]" style={{ fontSize: '12px' }}>
+        <div className="w-[296px] text-[12px]">
           {/* Overview */}
-          <div className="text-white font-bold mb-[16px]" style={{ fontSize: '24px' }}>
+          <div className="text-white font-bold mb-[16px] !text-[24px]">
             Overview
           </div>
+          
           {/* Details */}
           <div>
-            <div style={{ color: '#9198A1', marginBottom: '8px' }}>Details</div>
-            <div style={{ backgroundColor: 'rgb(10,10,10)', border: '1px solid rgb(41,41,41)', borderRadius: '6px', padding: '10px' }}>
+            <div className="text-[#9198A1] mb-[8px]">Details</div>
+            <div className="bg-[rgb(10,10,10)] border border-[rgb(41,41,41)] rounded-[6px] p-[10px]">
               {/* Name */}
-              <div style={{ display: 'flex', flexDirection: 'row', justifyContent: 'space-between' }}>
-                <div style={{ color: '#9198A1' }}>Name</div>
-                <div style={{ color: '#ededed' }}>{client.name}</div>
+              <div className="flex flex-row justify-between">
+                <div className="text-[#9198A1]">Name</div>
+                <div className="text-[#ededed]">{client.name}</div>
               </div>
               
               {/* Divider */}
-              <div style={{ marginTop: '10px', marginBottom: '10px', height: '1px', borderRadius: '9999px', backgroundColor: 'rgb(41,41,41)' }}></div>
+              <div className="mt-[10px] mb-[10px] h-[1px] rounded-full bg-[rgb(41,41,41)]"></div>
               
               {/* Phone Number */}
-              <div style={{ display: 'flex', flexDirection: 'row', justifyContent: 'space-between' }}>
-                <div style={{ color: '#9198A1' }}>Phone Number</div>
-                <div style={{ color: '#ededed' }}>(555) 123-4567</div>
+              <div className="flex flex-row justify-between">
+                <div className="text-[#9198A1]">Phone Number</div>
+                <div className="text-[#ededed]">(555) 123-4567</div>
               </div>
               
               {/* Divider */}
-              <div style={{ marginTop: '10px', marginBottom: '10px', height: '1px', borderRadius: '9999px', backgroundColor: 'rgb(41,41,41)' }}></div>
+              <div className="mt-[10px] mb-[10px] h-[1px] rounded-full bg-[rgb(41,41,41)]"></div>
               
               {/* Email */}
-              <div style={{ display: 'flex', flexDirection: 'row', justifyContent: 'space-between' }}>
-                <div style={{ color: '#9198A1' }}>Email</div>
-                <div style={{ color: '#ededed' }}>client@email.com</div>
+              <div className="flex flex-row justify-between">
+                <div className="text-[#9198A1]">Email</div>
+                <div className="text-[#ededed]">client@email.com</div>
               </div>
             </div>
           </div>
           
           {/* Divider */}
-          <div style={{ marginTop: '16px', marginBottom: '16px', height: '1px', borderRadius: '999px', backgroundColor: 'rgb(41,41,41)' }}></div>
+          <div className="mt-[16px] mb-[16px] h-[1px] rounded-[999px] bg-[rgb(41,41,41)]"></div>
           
           {/* Properties */}
           <div>
-            <div style={{ color: '#9198A1', marginBottom: '8px' }}>Properties</div>
-            <div style={{ color: '#ededed' }}>No one assigned</div>
+            <div className="text-[#9198A1] mb-[8px]">Properties</div>
+            <div className="text-[#ededed]">No one assigned</div>
           </div>
           
           {/* Divider */}
-          <div style={{ marginTop: '16px', marginBottom: '16px', height: '1px', borderRadius: '999px', backgroundColor: 'rgb(41,41,41)' }}></div>
+          <div className="mt-[16px] mb-[16px] h-[1px] rounded-[999px] bg-[rgb(41,41,41)]"></div>
           
           {/* Labels */}
           <div>
-            <div style={{ color: '#9198A1', marginBottom: '8px' }}>Labels</div>
-            <div style={{ color: '#ededed' }}>None yet</div>
+            <div className="text-[#9198A1] mb-[8px]">Labels</div>
+            <div className="text-[#ededed]">None yet</div>
           </div>
           
           {/* Divider */}
-          <div style={{ marginTop: '16px', marginBottom: '16px', height: '1px', borderRadius: '999px', backgroundColor: 'rgb(41,41,41)' }}></div>
+          <div className="mt-[16px] mb-[16px] h-[1px] rounded-[999px] bg-[rgb(41,41,41)]"></div>
           
           {/* Budget */}
           <div>
-            <div style={{ color: '#9198A1', marginBottom: '8px' }}>Budget</div>
-            <div style={{ color: '#ededed' }}>$450,000</div>
+            <div className="text-[#9198A1] mb-[8px]">Budget</div>
+            <div className="text-[#ededed]">$450,000</div>
           </div>
           
           {/* Divider */}
-          <div style={{ marginTop: '16px', marginBottom: '16px', height: '1px', borderRadius: '999px', backgroundColor: 'rgb(41,41,41)' }}></div>
+          <div className="mt-[16px] mb-[16px] h-[1px] rounded-[999px] bg-[rgb(41,41,41)]"></div>
           
           {/* Documents */}
           <div>
-            <div style={{ color: '#9198A1', marginBottom: '8px' }}>Documents</div>
-            <div style={{ display: 'flex', flexDirection: 'row', flexWrap: 'wrap', gap: '8px' }}>
+            <div className="text-[#9198A1] mb-[8px]">Documents</div>
+            <div className="flex flex-row flex-wrap gap-[8px]">
               {/* Document Icon 1 */}
-              <div style={{ backgroundColor: 'rgb(10,10,10)', border: '1px solid rgb(41,41,41)', borderRadius: '6px', padding: '10px', width: '48px', height: '48px', display: 'flex', alignItems: 'center', justifyContent: 'center' }}>
+              <div className="bg-[rgb(10,10,10)] border border-[rgb(41,41,41)] rounded-[6px] p-[10px] w-[48px] h-[48px] flex items-center justify-center">
                 <svg version="1.1" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16.7871 20.9473" width="20" height="24">
                   <g>
                     <rect height="20.9473" opacity="0" width="16.7871" x="0" y="0"/>
@@ -156,7 +169,7 @@ export default function BuyerOverview({ params }: { params: { id: string } }) {
                 </svg>
               </div>
               {/* Document Icon 2 */}
-              <div style={{ backgroundColor: 'rgb(10,10,10)', border: '1px solid rgb(41,41,41)', borderRadius: '6px', padding: '10px', width: '48px', height: '48px', display: 'flex', alignItems: 'center', justifyContent: 'center' }}>
+              <div className="bg-[rgb(10,10,10)] border border-[rgb(41,41,41)] rounded-[6px] p-[10px] w-[48px] h-[48px] flex items-center justify-center">
                 <svg version="1.1" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16.7871 20.9473" width="20" height="24">
                   <g>
                     <rect height="20.9473" opacity="0" width="16.7871" x="0" y="0"/>
@@ -166,7 +179,7 @@ export default function BuyerOverview({ params }: { params: { id: string } }) {
                 </svg>
               </div>
               {/* Document Icon 3 */}
-              <div style={{ backgroundColor: 'rgb(10,10,10)', border: '1px solid rgb(41,41,41)', borderRadius: '6px', padding: '10px', width: '48px', height: '48px', display: 'flex', alignItems: 'center', justifyContent: 'center' }}>
+              <div className="bg-[rgb(10,10,10)] border border-[rgb(41,41,41)] rounded-[6px] p-[10px] w-[48px] h-[48px] flex items-center justify-center">
                 <svg version="1.1" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16.7871 20.9473" width="20" height="24">
                   <g>
                     <rect height="20.9473" opacity="0" width="16.7871" x="0" y="0"/>
@@ -179,58 +192,60 @@ export default function BuyerOverview({ params }: { params: { id: string } }) {
           </div>
           
           {/* Divider */}
-          <div style={{ marginTop: '16px', marginBottom: '16px', height: '1px', borderRadius: '999px', backgroundColor: 'rgb(41,41,41)' }}></div>
+          <div className="mt-[16px] mb-[16px] h-[1px] rounded-[999px] bg-[rgb(41,41,41)]"></div>
           
           {/* Events */}
           <div>
-            <div style={{ color: '#9198A1', marginBottom: '8px' }}>Events</div>
-            <div style={{ color: '#ededed' }}>Successfully merging this pull request may close these issues</div>
+            <div className="text-[#9198A1] mb-[8px]">Events</div>
+            <div className="text-[#ededed]">Successfully merging this pull request may close these issues</div>
           </div>
           
           {/* Divider */}
-          <div style={{ marginTop: '16px', marginBottom: '16px', height: '1px', borderRadius: '999px', backgroundColor: 'rgb(41,41,41)' }}></div>
+          <div className="mt-[16px] mb-[16px] h-[1px] rounded-[999px] bg-[rgb(41,41,41)]"></div>
           
           {/* Notifications */}
           <div>
-            <div style={{ color: '#9198A1', marginBottom: '8px' }}>Notifications</div>
-            <div style={{ color: '#ededed' }}>Nothing</div>
+            <div className="text-[#9198A1] mb-[8px]">Notifications</div>
+            <div className="text-[#ededed]">Nothing</div>
           </div>
           
           {/* Divider */}
-          <div style={{ marginTop: '16px', marginBottom: '16px', height: '1px', borderRadius: '999px', backgroundColor: 'rgb(41,41,41)' }}></div>
+          <div className="mt-[16px] mb-[16px] h-[1px] rounded-[999px] bg-[rgb(41,41,41)]"></div>
           
           {/* Timeline */}
           <div>
-            <div style={{ color: '#9198A1', marginBottom: '8px' }}>Timeline</div>
+            <div className="text-[#9198A1] mb-[8px]">Timeline</div>
             {/* Progress Bar */}
             <div className="w-full h-[6px] rounded-[9999px] bg-[rgb(31,31,31)] relative mt-[8px]">
               <div 
-                className="absolute top-0 bottom-0 left-0 h-[6px] rounded-[9999px] bg-[oklch(0.717_0.1648_250.794)]"
-                style={{ width: '60%' }}
+                className="absolute top-0 bottom-0 left-0 h-[6px] rounded-[9999px] bg-[oklch(0.717_0.1648_250.794)] w-[60%]"
               />
-              <div className="w-[12px] h-[12px] rounded-[9999px] absolute top-[50%] transform -translate-y-[50%] z-10 bg-[oklch(0.717_0.1648_250.794)]" style={{ left: 'calc(20% - 6px)' }}></div>
-              <div className="w-[12px] h-[12px] rounded-[9999px] absolute top-[50%] transform -translate-y-[50%] z-10 bg-[oklch(0.717_0.1648_250.794)]" style={{ left: 'calc(40% - 6px)' }}></div>
-              <div className="w-[12px] h-[12px] rounded-[9999px] absolute top-[50%] transform -translate-y-[50%] z-10 bg-[oklch(0.717_0.1648_250.794)]" style={{ left: 'calc(60% - 6px)' }}></div>
-              <div className="w-[12px] h-[12px] rounded-[9999px] absolute top-[50%] transform -translate-y-[50%] z-10 bg-[rgb(31,31,31)]" style={{ left: 'calc(80% - 6px)' }}></div>
+              <div className="w-[12px] h-[12px] rounded-[9999px] absolute top-[50%] transform -translate-y-[50%] z-10 bg-[oklch(0.717_0.1648_250.794)] left-[calc(20%-6px)]"></div>
+              <div className="w-[12px] h-[12px] rounded-[9999px] absolute top-[50%] transform -translate-y-[50%] z-10 bg-[oklch(0.717_0.1648_250.794)] left-[calc(40%-6px)]"></div>
+              <div className="w-[12px] h-[12px] rounded-[9999px] absolute top-[50%] transform -translate-y-[50%] z-10 bg-[oklch(0.717_0.1648_250.794)] left-[calc(60%-6px)]"></div>
+              <div className="w-[12px] h-[12px] rounded-[9999px] absolute top-[50%] transform -translate-y-[50%] z-10 bg-[rgb(31,31,31)] left-[calc(80%-6px)]"></div>
             </div>
           </div>
           
           {/* Divider */}
-          <div style={{ marginTop: '16px', marginBottom: '16px', height: '1px', borderRadius: '999px', backgroundColor: 'rgb(41,41,41)' }}></div>
+          <div className="mt-[16px] mb-[16px] h-[1px] rounded-[999px] bg-[rgb(41,41,41)]"></div>
           
           {/* Appointments */}
           <div>
-            <div style={{ color: '#9198A1', marginBottom: '8px' }}>Appointments</div>
-            <div style={{ color: '#ededed' }}>None</div>
+            <div className="text-[#9198A1] mb-[8px]">Appointments</div>
+            <div className="text-[#ededed]">None</div>
           </div>
           
           {/* Divider */}
-          <div style={{ marginTop: '16px', marginBottom: '16px', height: '1px', borderRadius: '999px', backgroundColor: 'rgb(41,41,41)' }}></div>
+          <div className="mt-[16px] mb-[16px] h-[1px] rounded-[999px] bg-[rgb(41,41,41)]"></div>
           
           {/* Participants */}
           <div>
-            <div style={{ color: '#9198A1', marginBottom: '8px' }}>Participants</div>
-            <div style={{ color: '#ededed' }}>None</div>
+            <div className="text-[#9198A1] mb-[8px]">Participants</div>
+            <div className="flex gap-[8px]">
+              <div className="w-[26px] h-[26px] rounded-[99999px] bg-[rgb(10,10,10)] border border-[rgb(41,41,41)]"></div>
+              <div className="w-[26px] h-[26px] rounded-[99999px] bg-[rgb(10,10,10)] border border-[rgb(41,41,41)]"></div>
+            </div>
           </div>
         </div>
       </div>
