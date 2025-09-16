@@ -4,20 +4,33 @@ import { useState, useRef, useEffect } from "react";
 import { usePathname, useRouter } from "next/navigation";
 
 const generalMenuItems = [
-  { name: "Overview", count: null },
-  { name: "Active", count: 11 },
-  { name: "Prospects", count: 47 },
-  { name: "Buyers", count: 32 },
-  { name: "Activity", count: null },
-  { name: "Storage", count: null },
-  { name: "Support", count: null },
-  { name: "Settings", count: null }
+  { name: "Dashboard", count: null },
+  { name: "Leads", count: 47 },
+  { name: "Clients", count: 32 },
+  { name: "Contracts", count: 8 },
+  { name: "Calendar", count: null },
+  { name: "Documents", count: null },
+  { name: "Analytics", count: null }
 ];
 
-const buyerMenuItems = [
+const clientMenuItems = [
+  { name: "Details", count: null },
+  { name: "Timeline", count: null },
+  { name: "Properties", count: null },
+  { name: "Offers", count: null },
+  { name: "Communication", count: null },
+  { name: "Documents", count: null }
+];
+
+const contractMenuItems = [
   { name: "Overview", count: null },
-  { name: "Buyer", count: null },
-  { name: "Metadata", count: null }
+  { name: "Timeline", count: null },
+  { name: "Documents", count: null }
+];
+
+const leadMenuItems = [
+  { name: "Details", count: null },
+  { name: "Communication", count: null }
 ];
 
 export default function BuyLayout({
@@ -34,10 +47,19 @@ export default function BuyLayout({
   const [selectedWidth, setSelectedWidth] = useState(0);
   const containerRef = useRef(null);
   
-  // Check if we're on a buyer detail page (URL like /buy/1, /buy/2, etc.)
-  const isOnBuyerDetail = () => {
+  // Check what type of detail page we're on
+  const getDetailType = () => {
     const pathSegments = pathname.split('/');
-    return pathSegments.length >= 3 && pathSegments[1] === 'buy' && /^\d+$/.test(pathSegments[2]);
+    if (pathSegments.length >= 4 && pathSegments[1] === 'buy') {
+      if (pathSegments[2] === 'clients' && /^\d+$/.test(pathSegments[3])) {
+        return 'client';
+      } else if (pathSegments[2] === 'contracts' && /^\d+$/.test(pathSegments[3])) {
+        return 'contract';
+      } else if (pathSegments[2] === 'leads' && /^\d+$/.test(pathSegments[3])) {
+        return 'lead';
+      }
+    }
+    return null;
   };
   
   const getSelectedMenuItem = () => {
@@ -45,12 +67,19 @@ export default function BuyLayout({
     const lastSegment = pathSegments[pathSegments.length - 1];
     
     if (lastSegment === 'buy') {
-      return 'overview';
+      return 'dashboard';
     }
     
-    // Handle buyer detail routes like /buy/1/overview, /buy/1/buyer, etc.
-    if (isOnBuyerDetail()) {
-      return pathSegments.length === 4 ? pathSegments[3] : 'overview';
+    // Handle detail routes based on type
+    const detailType = getDetailType();
+    if (detailType) {
+      if (pathSegments.length === 5) {
+        return pathSegments[4];
+      }
+      // Default pages for each type
+      if (detailType === 'client') return 'details';
+      if (detailType === 'contract') return 'overview';
+      if (detailType === 'lead') return 'details';
     }
     
     return lastSegment;
@@ -58,7 +87,11 @@ export default function BuyLayout({
   
   const selectedMenuItem = getSelectedMenuItem();
   
-  const menuItems = isOnBuyerDetail() ? buyerMenuItems : generalMenuItems;
+  const detailType = getDetailType();
+  const menuItems = detailType === 'client' ? clientMenuItems :
+                     detailType === 'contract' ? contractMenuItems :
+                     detailType === 'lead' ? leadMenuItems :
+                     generalMenuItems;
   
   useEffect(() => {
     if (containerRef.current) {
@@ -136,10 +169,11 @@ export default function BuyLayout({
                 : "text-[#888] hover:text-white"
             }`}
             onClick={() => {
-              if (isOnBuyerDetail()) {
+              if (detailType) {
                 const pathSegments = pathname.split('/');
-                const buyerId = pathSegments[2];
-                router.push(`/buy/${buyerId}/${item.name.toLowerCase()}`);
+                const entityId = pathSegments[3];
+                const entityType = pathSegments[2];
+                router.push(`/buy/${entityType}/${entityId}/${item.name.toLowerCase()}`);
               } else {
                 router.push(`/buy/${item.name.toLowerCase()}`);
               }

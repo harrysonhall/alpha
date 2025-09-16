@@ -1,5 +1,5 @@
 import { redirect } from "next/navigation";
 
 export default function BuyPage() {
-  redirect("/buy/overview");
+  redirect("/buy/dashboard");
 }
