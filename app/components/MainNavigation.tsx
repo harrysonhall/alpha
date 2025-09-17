@@ -2,7 +2,7 @@
 
 import { usePathname, useRouter } from "next/navigation";
 
-const tabs = ["Buy", "Sell", "Find"];
+const tabs = ["Home", "Buy", "Sell", "Find"];
 
 const clientsData = [
   { id: 1, name: "Sarah Johnson" },
@@ -21,7 +21,8 @@ export default function MainNavigation() {
   
   const getSelectedTab = () => {
     const path = pathname.split('/')[1];
-    return tabs.map(t => t.toLowerCase()).includes(path) ? path : "buy";
+    if (path === '' || path === undefined) return 'home';
+    return tabs.map(t => t.toLowerCase()).includes(path) ? path : "home";
   };
   
   const selectedTab = getSelectedTab();
@@ -45,7 +46,13 @@ export default function MainNavigation() {
                 ? "text-[oklch(0.717_0.1648_250.794)]"
                 : "text-[rgb(161,161,161)] hover:text-white"
             }`}
-            onClick={() => router.push(`/${tab.toLowerCase()}`)}
+            onClick={() => {
+              if (tab === 'Home') {
+                router.push('/');
+              } else {
+                router.push(`/${tab.toLowerCase()}`);
+              }
+            }}
           >
             {tab}
           </div>

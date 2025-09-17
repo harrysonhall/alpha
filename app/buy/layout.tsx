@@ -7,10 +7,7 @@ const generalMenuItems = [
   { name: "Dashboard", count: null },
   { name: "Leads", count: 47 },
   { name: "Clients", count: 32 },
-  { name: "Contracts", count: 8 },
-  { name: "Calendar", count: null },
-  { name: "Documents", count: null },
-  { name: "Analytics", count: null }
+  { name: "Transactions", count: 8 }
 ];
 
 const clientMenuItems = [
@@ -19,7 +16,7 @@ const clientMenuItems = [
   { name: "Properties", count: null }
 ];
 
-const contractMenuItems = [
+const transactionMenuItems = [
   { name: "Overview", count: null },
   { name: "Timeline", count: null },
   { name: "Documents", count: null }
@@ -50,8 +47,8 @@ export default function BuyLayout({
     if (pathSegments.length >= 4 && pathSegments[1] === 'buy') {
       if (pathSegments[2] === 'clients' && /^\d+$/.test(pathSegments[3])) {
         return 'client';
-      } else if (pathSegments[2] === 'contracts' && /^\d+$/.test(pathSegments[3])) {
-        return 'contract';
+      } else if (pathSegments[2] === 'transactions' && /^\d+$/.test(pathSegments[3])) {
+        return 'transaction';
       } else if (pathSegments[2] === 'leads' && /^\d+$/.test(pathSegments[3])) {
         return 'lead';
       }
@@ -75,7 +72,7 @@ export default function BuyLayout({
       }
       // Default pages for each type
       if (detailType === 'client') return 'details';
-      if (detailType === 'contract') return 'overview';
+      if (detailType === 'transaction') return 'overview';
       if (detailType === 'lead') return 'details';
     }
     
@@ -86,7 +83,7 @@ export default function BuyLayout({
   
   const detailType = getDetailType();
   const menuItems = detailType === 'client' ? clientMenuItems :
-                     detailType === 'contract' ? contractMenuItems :
+                     detailType === 'transaction' ? transactionMenuItems :
                      detailType === 'lead' ? leadMenuItems :
                      generalMenuItems;
   
