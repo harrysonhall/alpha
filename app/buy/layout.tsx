@@ -5,13 +5,13 @@ import { usePathname, useRouter } from "next/navigation";
 
 const generalMenuItems = [
   { name: "Dashboard", count: null },
-  { name: "Leads", count: 47 },
+  { name: "Transactions", count: 8 },
   { name: "Clients", count: 32 },
-  { name: "Transactions", count: 8 }
+  { name: "Leads", count: 47 }
 ];
 
 const clientMenuItems = [
-  { name: "Details", count: null },
+  { name: "Overview", count: null },
   { name: "Documents", count: null },
   { name: "Properties", count: null }
 ];
@@ -71,7 +71,7 @@ export default function BuyLayout({
         return pathSegments[4];
       }
       // Default pages for each type
-      if (detailType === 'client') return 'details';
+      if (detailType === 'client') return 'overview';
       if (detailType === 'transaction') return 'overview';
       if (detailType === 'lead') return 'details';
     }
@@ -167,7 +167,11 @@ export default function BuyLayout({
                 const pathSegments = pathname.split('/');
                 const entityId = pathSegments[3];
                 const entityType = pathSegments[2];
-                router.push(`/buy/${entityType}/${entityId}/${item.name.toLowerCase()}`);
+                if (detailType === 'client' && item.name === 'Overview') {
+                  router.push(`/buy/${entityType}/${entityId}`);
+                } else {
+                  router.push(`/buy/${entityType}/${entityId}/${item.name.toLowerCase()}`);
+                }
               } else {
                 router.push(`/buy/${item.name.toLowerCase()}`);
               }

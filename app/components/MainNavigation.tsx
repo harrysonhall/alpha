@@ -2,7 +2,7 @@
 
 import { usePathname, useRouter } from "next/navigation";
 
-const tabs = ["Home", "Buy", "Sell", "Find"];
+const tabs = ["Buy", "Sell", "Find"];
 
 const clientsData = [
   { id: 1, name: "Sarah Johnson" },
@@ -21,8 +21,7 @@ export default function MainNavigation() {
   
   const getSelectedTab = () => {
     const path = pathname.split('/')[1];
-    if (path === '' || path === undefined) return 'home';
-    return tabs.map(t => t.toLowerCase()).includes(path) ? path : "home";
+    return tabs.map(t => t.toLowerCase()).includes(path) ? path : "";
   };
   
   const selectedTab = getSelectedTab();
@@ -36,23 +35,40 @@ export default function MainNavigation() {
   const showClientsLabel = isOnClientDetailPage();
 
   return (
-    <div className="h-[64px] flex items-center pl-[24px] pr-[24px]">
+    <div className="h-[64px] flex items-center pl-[32px] pr-[32px] pt-[10px]">
       <div className="flex items-center gap-6">
+        {/* Home Logo */}
+        <div
+          className="cursor-pointer text-white"
+          onClick={() => router.push('/')}
+        >
+          <div className="h-[20px]">
+            <svg xmlns="http://www.w3.org/2000/svg" height="20" viewBox="0 0 426 426" style={{ height: '100%', width: 'auto' }}>
+              <g transform="translate(-837.401 -413.401)">
+                <circle cx="65" cy="65" r="65" transform="translate(837.401 413.401)" fill="currentColor"/>
+                <circle cx="65" cy="65" r="65" transform="translate(985.401 413.401)" fill="currentColor"/>
+                <circle cx="65" cy="65" r="65" transform="translate(1133.401 413.401)" fill="currentColor"/>
+                <circle cx="65" cy="65" r="65" transform="translate(985.401 561.401)" fill="currentColor"/>
+                <circle cx="65" cy="65" r="65" transform="translate(985.401 709.401)" fill="currentColor"/>
+              </g>
+            </svg>
+          </div>
+        </div>
+        
+        {/* Separator */}
+        <svg data-testid="geist-icon" height="16" stroke-linejoin="round" style={{ width: '16px', height: '16px', color: 'rgb(100,100,100)', opacity: '0.5' }} viewBox="0 0 16 16" width="16">
+          <path fillRule="evenodd" clipRule="evenodd" d="M4.01526 15.3939L4.3107 14.7046L10.3107 0.704556L10.6061 0.0151978L11.9849 0.606077L11.6894 1.29544L5.68942 15.2954L5.39398 15.9848L4.01526 15.3939Z" fill="currentColor"></path>
+        </svg>
+        
         {tabs.map((tab) => (
           <div
             key={tab}
             className={`cursor-pointer transition-colors ${
               selectedTab === tab.toLowerCase()
-                ? "text-[oklch(0.717_0.1648_250.794)]"
+                ? "text-white"
                 : "text-[rgb(161,161,161)] hover:text-white"
             }`}
-            onClick={() => {
-              if (tab === 'Home') {
-                router.push('/');
-              } else {
-                router.push(`/${tab.toLowerCase()}`);
-              }
-            }}
+            onClick={() => router.push(`/${tab.toLowerCase()}`)}
           >
             {tab}
           </div>
